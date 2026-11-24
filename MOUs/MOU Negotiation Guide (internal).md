@@ -17,11 +17,20 @@ All four MOUs share the same structure (16 clauses + Annex A registered opportun
 | **5.5 + Annex A** | Projects already presented are registered **from signing** | Protects what we have already introduced (TBEA/CRRC projects, AIMS's first lead) |
 | **6 Non-circumvention** | No direct or indirect dealing with registered customers (incl. affiliates, staff, other partners); enquiries passed to us in 5 days | The core protection |
 | **7.1 Scope of remuneration** | Commission on **every** contract, follow-on order, expansion, spare part and service — even if Ulusoy doesn't sign | Captures after-sales value (where AIMS says most value is) |
-| **7.2 Floor rate** | Not less than **[●]%** unless agreed otherwise | Fill in before sending (see section 3) |
+| **7.2 Rate and base** | Default commission (CRRC 3%, TBEA 6%; AIMS and AILU left as [●] for management decision) on the **full contract value incl. variations, spares and services, excl. only VAT** | No shrinking of the base |
 | **7.3 Payment** | USD, pro-rata within 15 days of each customer payment, **no set-off** | Cash flow tied to theirs, no deductions |
 | **7.4 Information rights** | They tell us about every offer, contract, payment; invoice copies on request | Lets us check commissions |
 | **7.5 Tail period** | Commission owed on contracts signed **up to 24 months after the MOU ends** | Blocks "terminate, then deal directly" |
-| **7.6 Breach** | Full commission **plus liquidated damages [●]%** | A real deterrent |
+| **7.6 Breach** | Full commission **plus liquidated damages** (CRRC 5%, TBEA 8%; AIMS and AILU [●]), stated as a genuine pre-estimate of loss | A real deterrent, drafted to be enforceable |
+| **7.7 Payment shortfalls** | If they reduce or waive the customer's payment, or the contract is cancelled by their fault, commission is on the full value | They can't "discount away" our commission |
+| **7.8 Tax gross-up** | No withholding; if tax must be withheld, they increase the payment | Protects against Chinese withholding on service fees |
+| **7.9–7.10 Interest and audit** | 1% per month late interest; annual independent audit (they pay if underpayment >5%) | Enforces 7.4 information rights |
+| **2.4 Ulusoy's freedom** | Ulusoy may work with competitors | Essential: we offer the same projects to CRRC and TBEA |
+| **5.6 Pre-signing introductions** | Anything introduced in writing before signing is registered on notice within 30 days, protected from the original date | Protects Beta (already named to Xindi) without naming it in the MOU |
+| **5.7 Indirect purchases** | Purchases by EPC contractors, developers, traders or affiliates count | Most CRRC/TBEA purchases go through EPCs |
+| **6.4 Anti-avoidance and price parity** | No splitting or re-routing contracts; our customers get prices no worse than direct | Stops price games |
+| **12.3 Liability** | They are responsible for products; Ulusoy's liability capped at 12 months' commission | We are not the manufacturer |
+| **12.4 Assignment** | Ulusoy may move the MOU to any group company; change of control doesn't affect us | Flexibility on our side |
 | **10 Confidentiality** | 5 years; customer information **remains Ulusoy's** | Our leads stay ours |
 | **12.2 Non-solicitation** | They can't hire our staff for 12 months after | Protects our team |
 | **14 Term** | 3 years, auto-renewing; protection clauses survive | Long protection by default |
@@ -31,28 +40,28 @@ All four MOUs share the same structure (16 clauses + Annex A registered opportun
 
 | Company | Ulusoy-favourable special clause | Annex A (registered at signing) |
 |---|---|---|
-| **CRRC** | Existing cooperation (the wind project) **is a Registered Opportunity** from signing — without naming it | PLAKE + Makedonski Brod; Radilovo–Katselovo; Karnobat; Middle East off-grid; the existing wind project |
+| **CRRC** | Existing projects stay under their separate contracts (e.g. the CRRC–Ulusoy–Orient contract), with no double commission; **future projects and follow-on orders with those customers are registered** — nothing named | PLAKE + Makedonski Brod; Radilovo–Katselovo; Karnobat; Middle East off-grid; the existing wind project |
 | **TBEA** | Projects already presented by letter and presentation are registered from signing | Radilovo–Katselovo; PLAKE + Golem Kamen; Karnobat; Middle East off-grid |
-| **AIMS** | AIMS must **first offer Ulusoy the local implementation (EPC/installation) and first-line service role**; our share of after-sales revenue counts as remuneration | The transformer manufacturer presented on 24 Nov (fill in the name only when you send the MOU — it registers the lead) |
+| **AIMS** | AIMS must **first offer Ulusoy the local implementation (EPC/installation) and first-line service role**; Ulusoy gets **at least [●]% of after-sales service revenue** from registered customers (to be decided) | None listed — Beta is protected by Clause 5.6: send a registration email within 30 days of signing |
 | **AILU** | **Right of first refusal to become AILU's distributor in Türkiye** for any product line; **free samples** and USD quotes within 5 days | None yet — register by notice as leads appear |
 
 **Check before sending:**
 - **CRRC:** the CRRC Wind legal name; Annex A uses the CRRC version of North Macedonia (PLAKE + Makedonski Brod). The TBEA MOU uses PLAKE + Golem Kamen — confirm the current configuration with the partner.
 - **TBEA:** which TBEA entity signs (parent TBEA Co., Ltd. or a subsidiary such as the international or Hengyang company).
-- **AIMS:** do **not** add anything about free concepts (Xindi asked for confidentiality). Confirm the signing entity name and address.
+- **AIMS:** do **not** add anything about free concepts (Xindi asked for confidentiality). Confirm the signing entity name and address. **Within 30 days of signing, register Beta by email under Clause 5.6**, quoting your earlier message to Xindi as the original introduction date.
 - **AILU:** confirm the registered address (88 Yangle Road; district to confirm).
-- **All:** fill in the [●] rates and the date and place of signing.
+- **All:** fill in the date and place of signing; review the rates below.
 
-## 3. Suggested rates to fill in (for discussion internally)
+## 3. Rates in the drafts
 
-| | Commission floor (7.2) | Liquidated damages (7.6) | Notes |
+| | Commission (7.2) | Liquidated damages (7.6) | Notes |
 |---|---|---|---|
-| CRRC (turbines, large projects) | 2–3% | 5% | Large contract values; lower % still meaningful |
-| TBEA (transformers, substations, EPC) | 3–5% | 5% | Lower % on EPC, higher on equipment |
-| AIMS (automation projects) | 5–8% | 10% | Plus after-sales share; or Ulusoy as reseller with margin |
-| AILU (packaging, frames) | 5–10% (or distributor margin) | 10% | Smaller orders; distributor model likely in Stage 2 |
+| CRRC (turbines, large projects) | 3% | 5% | Large contract values; lower % still meaningful |
+| TBEA (transformers, substations, EPC) | 6% | 8% | Expect pushback towards 3–5% on EPC-scale contracts |
+| AIMS (automation projects) | [●] | [●] | Plus [●]% of after-sales service revenue — all to be decided by management |
+| AILU (packaging, frames) | [●] | [●] | To be decided by management; likely to move to a distributor margin in Stage 2 |
 
-These are typical market ranges for industrial agency arrangements, not quotes from the counterparties. Decide internally before sending.
+These are opening positions at the upper end of typical industrial agency ranges, not figures the counterparties have offered. Expect them to be negotiated down.
 
 ## 4. Expected pushback and fallback positions
 
@@ -70,6 +79,11 @@ These are typical market ranges for industrial agency arrangements, not quotes f
 | AILU distributor ROFR | "Too early" | ROFR limited to product lines Ulusoy has registered customers for |
 | HK arbitration | "Chinese law / CIETAC" | Singapore (SIAC) → CIETAC Beijing in English as last resort |
 
+| Tax gross-up | "Each side bears its own taxes" | Gross-up only for withholding tax; Ulusoy bears its own income tax |
+| Price parity (6.4) | "We can't commit to prices" | Keep anti-avoidance (no splitting/re-routing), drop price parity |
+| Ulusoy free to work with competitors (2.4) | "Not on the same project" | Accept: Ulusoy won't offer a directly competing product on the same registered project without telling them |
+| Liability cap | "Unlimited for confidentiality breaches" | Accept carve-out for wilful confidentiality breach |
+
 **Never concede:** registration itself, non-circumvention, confidentiality of our customer information, and some tail period. Without these the MOU gives us nothing.
 
 ## 5. Process tips
@@ -79,3 +93,12 @@ These are typical market ranges for industrial agency arrangements, not quotes f
 3. **Let them propose their template if they insist,** but bring our clauses 5–7 into it.
 4. **Have a Turkish lawyer (ideally with China experience) review** before signature.
 5. **Keep practical protection too:** stay on all customer communications, and where possible sign an NDA directly between Ulusoy and the customer.
+
+## 6. Risks that remain (not solvable in the drafts)
+
+1. **The drafts are deliberately one-sided.** Large state-owned companies (CRRC, TBEA) may reject them outright or send their own template. Be ready to transplant clauses 5–7 into their document.
+2. **State-owned company approvals.** CRRC and TBEA usually need internal approval for agency fees and may require the fee to be called a "service fee" with defined deliverables. Clause 11.2 helps; be ready to attach a short list of services.
+3. **Same projects offered to competitors.** Radilovo–Katselovo, Karnobat and the Middle East project are in both the CRRC and TBEA annexes. Clause 2.4 makes this legal, but handle it openly if asked, to keep trust.
+4. **Enforcement is still practical, not just legal.** Hong Kong arbitration awards are enforceable in mainland China, but cases take time and money. Staying on all customer communications is the best protection.
+5. **Liquidated damages** may be reduced by a tribunal if seen as a penalty; the "genuine pre-estimate" wording reduces, but does not remove, that risk.
+6. **The Chinese text** is our own translation. Have a native speaker and lawyer review it; the English prevails.

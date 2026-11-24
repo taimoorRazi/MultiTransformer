@@ -30,14 +30,15 @@ COMPANIES = {
     actions=[("Within two (2) weeks of signing, each Party names its contact persons.", "本备忘录签署后两（2）周内，双方各自指定联系人。"),
              ("CRRC reviews the opportunities in Annex A and gives its view on suitable turbine platforms and products within thirty (30) days.", "中车在三十（30）日内对附件A所列项目进行评估，并就适用的风机平台及产品提出意见。"),
              ("The Parties hold a working session within sixty (60) days of signing to agree a joint plan for the Territory.", "双方在本备忘录签署后六十（60）日内召开工作会议，商定合作区域的联合计划。")],
-    special=[("Existing cooperation. This MOU does not amend any existing agreement between the Parties or their affiliates. Any customer or project on which the Parties already cooperate is a Registered Opportunity from the date of signing.",
-              "现有合作。本备忘录不修改双方或其关联公司之间的任何现有协议。双方已在合作的任何客户或项目，自本备忘录签署之日起即为登记项目。")],
+    special=[("Existing cooperation. Projects on which the Parties already cooperate are governed by the separate agreements signed for them, which prevail for those projects; no remuneration is payable twice for the same contract. Any future project, expansion or follow-on order with the customers of those projects is a Registered Opportunity from the date of signing.",
+              "现有合作。双方已在合作的项目受为其另行签订的协议约束，该等协议对相关项目优先适用；同一合同不重复支付报酬。与该等项目客户之间的任何未来项目、扩建或追加订单，自本备忘录签署之日起即为登记项目。")],
     definitive=("a representation agreement for the Territory", "合作区域代理协议"),
+    rates=("3", "5"),
     annex=[("PLAKE and Makedonski Brod wind projects, North Macedonia (about 127 MW), through Ulusoy's development partner", "北马其顿 PLAKE 及 Makedonski Brod 风电项目（约127兆瓦），通过 Ulusoy 的开发合作伙伴"),
            ("Radilovo and Katselovo solar and battery storage projects, Bulgaria, through Ulusoy's development partner", "保加利亚 Radilovo 及 Katselovo 光伏及储能项目，通过 Ulusoy 的开发合作伙伴"),
            ("Karnobat solar expansion and battery storage, Bulgaria, through Ulusoy's development partner", "保加利亚 Karnobat 光伏扩建及储能项目，通过 Ulusoy 的开发合作伙伴"),
            ("Off-grid solar and battery storage project, Middle East, through Ulusoy's development partner", "中东离网光伏及储能项目，通过 Ulusoy 的开发合作伙伴"),
-           ("The wind project in Türkiye on which the Parties already cooperate", "双方已在合作的土耳其风电项目")],
+           ("Future projects, expansions and follow-on orders with the customers of the projects on which the Parties already cooperate in Türkiye", "与双方已在土耳其合作项目之客户之间的未来项目、扩建及追加订单")],
 ),
 "TBEA": dict(
     file="Ulusoy - TBEA - MOU (EN + ZH)",
@@ -61,6 +62,7 @@ COMPANIES = {
     special=[("Projects already presented. The projects already presented by Ulusoy to TBEA before signing, including by letter and presentation, are listed in Annex A and are Registered Opportunities from the date of signing.",
               "已介绍项目。Ulusoy 在本备忘录签署前已通过函件及演示文件向特变电工介绍的项目列于附件A，自签署之日起即为登记项目。")],
     definitive=("a representation agreement for the Territory", "合作区域代理协议"),
+    rates=("6", "8"),
     annex=[("Radilovo and Katselovo solar and battery storage projects, Bulgaria (371 MW AC / 1,200 MWh), through Ulusoy's development partner", "保加利亚 Radilovo 及 Katselovo 光伏及储能项目（371兆瓦交流 / 1,200兆瓦时），通过 Ulusoy 的开发合作伙伴"),
            ("PLAKE and Golem Kamen wind projects, North Macedonia, through Ulusoy's development partner", "北马其顿 PLAKE 及 Golem Kamen 风电项目，通过 Ulusoy 的开发合作伙伴"),
            ("Karnobat solar expansion and battery storage, Bulgaria, through Ulusoy's development partner", "保加利亚 Karnobat 光伏扩建及储能项目，通过 Ulusoy 的开发合作伙伴"),
@@ -85,11 +87,11 @@ COMPANIES = {
     actions=[("Within two (2) weeks of signing, each Party names its contact persons.", "本备忘录签署后两（2）周内，双方各自指定联系人。"),
              ("The Parties select the first Registered Opportunity and agree dates for a joint site survey in Türkiye.", "双方选定首个登记项目，并商定在土耳其开展联合现场调研的日期。"),
              ("AIMS provides English marketing materials, case studies and videos for use with customers in the Territory.", "AIMS 提供英文宣传资料、案例及视频，供在合作区域内向客户介绍使用。")],
-    special=[("Local implementation and service partner. For Registered Opportunities, AIMS shall first offer Ulusoy the role of local implementation partner (installation coordination, local subcontracting and site support) and first-line after-sales service partner, on terms to be agreed in good faith. Ulusoy's share of after-sales service revenue from Registered Customers forms part of its remuneration under Clause 7.",
-              "本地实施及服务合作伙伴。对于登记项目，AIMS 应优先向 Ulusoy 提供本地实施合作伙伴（安装协调、本地分包及现场支持）及一线售后服务合作伙伴的角色，具体条款由双方本着诚信原则商定。Ulusoy 在登记客户售后服务收入中的分成构成第七条项下报酬的一部分。")],
+    special=[("Local implementation and service partner. For Registered Opportunities, AIMS shall first offer Ulusoy the role of local implementation partner (installation coordination, local subcontracting and site support) and first-line after-sales service partner, on terms to be agreed in good faith. In any case Ulusoy receives not less than [●]% of the after-sales service revenue from Registered Opportunities, as part of its remuneration under Clause 7.",
+              "本地实施及服务合作伙伴。对于登记项目，AIMS 应优先向 Ulusoy 提供本地实施合作伙伴（安装协调、本地分包及现场支持）及一线售后服务合作伙伴的角色，具体条款由双方本着诚信原则商定。在任何情况下，Ulusoy 获得登记项目售后服务收入不低于[●]%的分成，作为第七条项下报酬的一部分。")],
     definitive=("a representation and local implementation partner agreement for the Territory", "合作区域代理及本地实施合作伙伴协议"),
-    annex=[("[Customer name — transformer manufacturer in Türkiye presented AIMS in November 2026, to be confirmed by Ulusoy]", "[客户名称——2026年11月已向其介绍 AIMS 的土耳其变压器制造商，由 Ulusoy 确认]"),
-           ("[Further opportunities to be added by registration notice]", "[其他项目将通过登记通知补充]")],
+    rates=("[●]", "[●]"),
+    annex=[("No opportunities listed at signing. Customers introduced before signing are registered under Clause 5.6; further opportunities are added by registration notice.", "签署时未列明项目。签署前已引荐的客户依第5.6条登记；其他项目通过登记通知补充。")],
 ),
 "AILU": dict(
     file="Ulusoy - AILU - MOU (EN + ZH)",
@@ -101,8 +103,8 @@ COMPANIES = {
     subtitle=("on Cooperation in Market Development for Packaging,\nPacking Systems and PV Frames in Türkiye and the Region", "关于在土耳其及周边地区开展包装、包装系统及光伏边框市场开发合作"),
     recital=("AILU, together with its subsidiaries, manufactures industrial paper sacks, plastic and barrier packaging, intelligent filling and packing systems (REVOPAC), cosmetic tubes and containers (IKKO) and composite photovoltaic module frames.",
              "艾录及其子公司从事工业纸袋、塑料及高阻隔包装、智能灌装及包装系统（锐派 REVOPAC）、化妆品软管及容器（艾鲲 IKKO）以及复合材料光伏组件边框的制造。"),
-    products=("(a) industrial paper sacks, including valve, square-bottom, heat-seal and sewn sacks; (b) plastic and barrier packaging and films; (c) REVOPAC filling, bagging, palletising and packing lines; (d) IKKO cosmetic, pharmaceutical and food tubes and containers; (e) composite photovoltaic module frames; and (f) any other AILU group products later offered in the Territory",
-              "（a）工业纸袋，包括阀口袋、方底袋、热封口袋及缝底袋；（b）塑料及高阻隔包装与薄膜；（c）锐派（REVOPAC）灌装、装袋、码垛及包装生产线；（d）艾鲲（IKKO）化妆品、药品及食品软管与容器；（e）复合材料光伏组件边框；以及（f）此后在合作区域内提供的任何其他艾录集团产品"),
+    products=("(a) industrial paper sacks, including valve, square-bottom, heat-seal and sewn sacks; (b) plastic and barrier packaging and films; (c) REVOPAC filling, bagging, palletising and packing lines; (d) IKKO cosmetic, pharmaceutical and food tubes and containers; (e) composite photovoltaic module frames and other new-energy products; (f) consumer and food paper packaging; and (g) any other AILU group products later offered in the Territory",
+              "（a）工业纸袋，包括阀口袋、方底袋、热封口袋及缝底袋；（b）塑料及高阻隔包装与薄膜；（c）锐派（REVOPAC）灌装、装袋、码垛及包装生产线；（d）艾鲲（IKKO）化妆品、药品及食品软管与容器；（e）复合材料光伏组件边框及其他新能源产品；（f）消费品及食品纸包装；以及（g）此后在合作区域内提供的任何其他艾录集团产品"),
     party_roles=("provide catalogues, technical data sheets, certificates and samples free of charge for customer trials; provide indicative and firm export prices in USD within five (5) working days of request; reserve production capacity for Registered Opportunities; provide technical support for qualification; and host customer visits to its plants",
                  "免费提供产品目录、技术数据表、证书及用于客户试用的样品；在收到请求后五（5）个工作日内提供以美元计价的指导价及正式出口报价；为登记项目预留产能；为产品认证提供技术支持；并接待客户参观工厂"),
     ulusoy_roles=("carry out a market study for the Territory; identify and develop customer accounts; organise samples, line trials and customer qualification; handle import, customs, warehousing and local delivery where agreed; manage claims and after-sales coordination; and provide market and competitor information",
@@ -111,9 +113,17 @@ COMPANIES = {
              ("Ulusoy completes a market study for Türkiye within about two (2) months and shares a joint entry plan with priority products and target customers.", "Ulusoy 在约两（2）个月内完成土耳其市场调研，并提交包含优先产品及目标客户的联合市场进入计划。"),
              ("AILU provides samples for the first customer trials within thirty (30) days of request.", "艾录在收到请求后三十（30）日内提供首批客户试用样品。")],
     special=[("Right to become distributor. AILU grants Ulusoy a right of first refusal to be appointed as AILU's distributor in Türkiye for any product line in the Territory. Before appointing any other distributor, agent or trading partner for Türkiye, AILU shall first offer the appointment to Ulusoy on the same terms.",
-              "成为经销商的权利。艾录授予 Ulusoy 就合作区域内任何产品线被指定为艾录土耳其经销商的优先权。在指定任何其他土耳其经销商、代理商或贸易伙伴之前，艾录应首先以相同条件向 Ulusoy 提供该指定。")],
+              "成为经销商的权利。艾录授予 Ulusoy 就合作区域内任何产品线被指定为艾录土耳其经销商的优先权。在指定任何其他土耳其经销商、代理商或贸易伙伴之前，艾录应首先以相同条件向 Ulusoy 提供该指定。"),
+             ("AILU subsidiaries. This MOU covers the products of AILU's subsidiaries, including Shanghai Revopac Packaging Technology Co., Ltd. (REVOPAC), Shanghai IKKO New Material Technology Co., Ltd. (IKKO) and Nantong Aina New Energy Technology Co., Ltd. [legal names to be confirmed]. AILU shall procure that they comply with this MOU.",
+              "艾录子公司。本备忘录涵盖艾录子公司的产品，包括上海锐派包装科技有限公司（REVOPAC）、上海艾鲲新材料科技有限公司（IKKO）及南通艾纳新能源科技有限公司[法定名称待确认]。艾录应促使上述子公司遵守本备忘录。"),
+             ("AILU-referred accounts. Customers in the Territory that AILU asks Ulusoy to develop, including those listed in Part 2 of Annex A, are Registered Opportunities of Ulusoy from the date AILU refers them, regardless of any earlier contact between AILU and those customers.",
+              "艾录转介客户。艾录请求 Ulusoy 开发的合作区域内客户（包括附件A第二部分所列客户），自艾录转介之日起即为 Ulusoy 的登记项目，无论艾录此前是否与该等客户有过接触。"),
+             ("Distributor pricing. Where Ulusoy buys Products for resale, AILU shall sell to Ulusoy at prices no less favourable than those offered to any other distributor or trading partner in the Territory, so that Ulusoy's margin replaces the commission under Clause 7.",
+              "经销价格。如 Ulusoy 采购合作产品用于转售，艾录向 Ulusoy 的售价不得劣于其向合作区域内任何其他经销商或贸易伙伴提供的价格，以 Ulusoy 的差价替代第七条项下的佣金。")],
     definitive=("a distribution agreement for agreed products in the Territory", "合作区域内约定产品的经销协议"),
-    annex=[("[No opportunities registered at signing — to be added by registration notice]", "[签署时暂无登记项目——将通过登记通知补充]")],
+    rates=("[●]", "[●]"),
+    annex=[("Part 1 — Opportunities introduced by Ulusoy: none listed at signing. Customers introduced before signing are registered under Clause 5.6; further opportunities are added by registration notice.", "第一部分——Ulusoy 引荐的项目：签署时未列明。签署前已引荐的客户依第5.6条登记；其他项目通过登记通知补充。"),
+           ("Part 2 — AILU-referred accounts (registered from the date of referral, 24 November 2026): Altınmarka Gıda San. ve Tic. A.Ş. (cocoa powder packaging); Omnia Nişasta (starch packaging); Mar Kimya Veteriner (milk powder packaging)", "第二部分——艾录转介客户（自转介之日即2026年11月24日起登记）：Altınmarka Gıda San. ve Tic. A.Ş.（可可粉包装）；Omnia Nişasta（淀粉包装）；Mar Kimya Veteriner（奶粉包装）")],
 ),
 }
 
@@ -121,6 +131,7 @@ COMPANIES = {
 def build(key):
     c = COMPANIES[key]
     S, SZ = c["short"]
+    R, LD = c["rates"]
     parties = [
         (f"This Memorandum of Understanding (the \"MOU\") is entered into on [date] in {c['place'][0]} by and between:",
          f"本谅解备忘录（以下简称“本备忘录”）由以下双方于[日期]在{c['place'][1]}签订："),
@@ -145,6 +156,8 @@ def build(key):
         (f"2.2 Territory. \"Territory\" means {TERRITORY_EN}.", f"2.2 合作区域。“合作区域”指{TERRITORY_ZH}。"),
         (f"2.3 Affiliates. {S} shall procure that its affiliates comply with this MOU as if they were a Party. Products supplied by {S}'s affiliates are covered by this MOU.",
          f"2.3 关联公司。{SZ}应促使其关联公司如同本备忘录一方一样遵守本备忘录。由{SZ}关联公司提供的产品同样受本备忘录约束。"),
+        ("2.4 Ulusoy's freedom to cooperate. Ulusoy is free to cooperate with other manufacturers and suppliers, including competitors, in the Territory and elsewhere. This does not breach this MOU, provided Ulusoy keeps the other Party's confidential information confidential.",
+         "2.4 Ulusoy 的合作自由。Ulusoy 可在合作区域内外自由与其他制造商及供应商（包括竞争对手）开展合作。只要 Ulusoy 对另一方的保密信息予以保密，上述合作不构成对本备忘录的违反。"),
     ]))
     clauses.append(("3. Roles of the Parties", "第三条 双方职责", [
         (f"3.1 Ulusoy will {c['ulusoy_roles'][0]}.", f"3.1 Ulusoy 将{c['ulusoy_roles'][1]}。"),
@@ -154,18 +167,22 @@ def build(key):
     clauses.append(("4. Staged Cooperation and Definitive Agreement", "第四条 分阶段合作及正式协议", [
         (f"4.1 The Parties intend to develop the cooperation in stages: market development, first orders, and a long-term presence in the Territory. The Parties shall negotiate in good faith and aim to sign {c['definitive'][0]} within six (6) months of signing this MOU.",
          f"4.1 双方拟分阶段推进合作：市场开发、首批订单及在合作区域内的长期布局。双方应本着诚信原则进行谈判，力争在本备忘录签署后六（6）个月内签订{c['definitive'][1]}。"),
-        (f"4.2 Right of first refusal. During the term of this MOU, before appointing any other agent, representative, distributor or partner for the Products in Türkiye, {S} shall first offer that appointment to Ulusoy on the same terms. Ulusoy shall respond within thirty (30) days.",
-         f"4.2 优先权。在本备忘录有效期内，{SZ}在为合作产品于土耳其指定任何其他代理商、代表、经销商或合作伙伴之前，应首先以相同条件向 Ulusoy 提供该指定。Ulusoy 应在三十（30）日内答复。"),
+        (f"4.2 Right of first refusal. During the term of this MOU, before appointing any other agent, representative, distributor or partner for the Products in Türkiye, {S} shall first offer that appointment to Ulusoy on the same terms. Ulusoy shall respond within thirty (30) days. If Ulusoy declines, {S} may appoint the third party only on terms no more favourable than those offered to Ulusoy; any better terms must first be offered to Ulusoy again.",
+         f"4.2 优先权。在本备忘录有效期内，{SZ}在为合作产品于土耳其指定任何其他代理商、代表、经销商或合作伙伴之前，应首先以相同条件向 Ulusoy 提供该指定。Ulusoy 应在三十（30）日内答复。如 Ulusoy 拒绝，{SZ}仅可按不优于向 Ulusoy 所提条件的条件指定该第三方；任何更优条件须首先再次向 Ulusoy 提供。"),
         ("4.3 Until a definitive agreement is signed, Clauses 5 to 7 govern all opportunities registered by Ulusoy.", "4.3 在正式协议签署前，Ulusoy 登记的所有项目机会均适用第五条至第七条。"),
     ] + [(f"4.{4+i} " + en, f"4.{4+i} " + zh) for i, (en, zh) in enumerate(c["special"])]))
     clauses.append(("5. Registration of Opportunities", "第五条 项目登记", [
         (f"5.1 Ulusoy may register any customer, project or opportunity in the Territory (a \"Registered Opportunity\") by written notice (including email) to {S}'s contact person, stating the customer, the project or plant and the Products of interest.",
          f"5.1 Ulusoy 可通过向{SZ}联系人发出书面通知（包括电子邮件）登记合作区域内的任何客户、项目或机会（“登记项目”），注明客户、项目或工厂及意向合作产品。"),
-        (f"5.2 {S} shall confirm the registration within ten (10) working days. If {S} does not reply within that period, the registration is deemed accepted. {S} may reject a registration only by showing, with written evidence dated before the registration notice, that it was already actively negotiating with that customer for the same project.",
-         f"5.2 {SZ}应在十（10）个工作日内确认登记。如{SZ}在该期限内未答复，视为接受登记。{SZ}仅可在出示登记通知日期之前的书面证据、证明其已就同一项目与该客户进行实质性洽谈的情况下拒绝登记。"),
+        (f"5.2 {S} shall confirm the registration within ten (10) working days. If {S} does not reply within that period, the registration is deemed accepted. {S} may reject a registration only by showing, with written evidence dated before the registration notice, that it was already actively negotiating with that customer for the same project. Registrations shall not otherwise be rejected.",
+         f"5.2 {SZ}应在十（10）个工作日内确认登记。如{SZ}在该期限内未答复，视为接受登记。{SZ}仅可在出示登记通知日期之前的书面证据、证明其已就同一项目与该客户进行实质性洽谈的情况下拒绝登记，除此之外不得拒绝登记。"),
         ("5.3 A Registered Opportunity covers the customer and its affiliates, for all of their projects and plants in the Territory involving the Products.", "5.3 登记项目涵盖该客户及其关联公司在合作区域内涉及合作产品的全部项目及工厂。"),
         ("5.4 A registration is protected for twenty-four (24) months from acceptance and is automatically renewed for further twelve (12) month periods while discussions, offers or orders with the customer continue.", "5.4 登记自接受之日起受保护二十四（24）个月，并在与该客户的洽谈、报价或订单持续期间自动续期，每次续期十二（12）个月。"),
         ("5.5 The opportunities listed in Annex A are Registered Opportunities from the date of signing.", "5.5 附件A所列项目自本备忘录签署之日起即为登记项目。"),
+        (f"5.6 Introductions before signing. Any customer or project that Ulusoy introduced or named to {S} in writing (including by email or messaging) before signing becomes a Registered Opportunity when Ulusoy confirms it by notice within thirty (30) days of signing, with protection counted from the date of the original introduction.",
+         f"5.6 签署前的引荐。Ulusoy 在本备忘录签署前以书面形式（包括电子邮件或即时通讯）向{SZ}引荐或提及的任何客户或项目，经 Ulusoy 在签署后三十（30）日内发出通知确认后即成为登记项目，保护期自最初引荐之日起计算。"),
+        ("5.7 Indirect purchases. Purchases of Products for a Registered Opportunity by any EPC contractor, developer, trader, investor or affiliate of the customer are treated as purchases by the Registered Opportunity.",
+         "5.7 间接采购。任何 EPC 总包商、开发商、贸易商、投资方或客户关联公司为登记项目采购合作产品，均视为登记项目的采购。"),
     ]))
     clauses.append(("6. Non-Circumvention", "第六条 不规避", [
         (f"6.1 {S} shall not, directly or indirectly (including through its affiliates, employees, other agents, distributors or partners), contact, quote, negotiate with, contract with or supply any Registered Opportunity except through or with the written consent of Ulusoy.",
@@ -173,38 +190,57 @@ def build(key):
         (f"6.2 Any enquiry that {S} receives from a Registered Opportunity shall be passed to Ulusoy within five (5) working days and handled jointly.",
          f"6.2 {SZ}收到登记项目的任何询价，应在五（5）个工作日内转交 Ulusoy，并由双方共同处理。"),
         (f"6.3 {S} shall not use information received from Ulusoy to approach any customer independently.", f"6.3 {SZ}不得利用从 Ulusoy 获得的信息独立接触任何客户。"),
+        (f"6.4 {S} shall not split, re-route or restructure any contract, or shift price between products and services, to reduce Ulusoy's remuneration. Prices offered for Registered Opportunities shall be no less favourable than those {S} offers directly to comparable customers in the Territory.",
+         f"6.4 {SZ}不得为减少 Ulusoy 的报酬而拆分、转移或重组任何合同，或在产品与服务之间转移价格。为登记项目提供的价格不得劣于{SZ}直接向合作区域内同类客户提供的价格。"),
     ]))
     clauses.append(("7. Remuneration of Ulusoy", "第七条 Ulusoy 的报酬", [
         (f"7.1 Ulusoy is entitled to remuneration on every contract, order, follow-on order, expansion, spare-parts sale and service agreement between {S} (or its affiliates) and a Registered Opportunity, whether or not Ulusoy signs it.",
          f"7.1 对于{SZ}（或其关联公司）与登记项目之间的每一份合同、订单、追加订单、扩建项目、备件销售及服务协议，无论 Ulusoy 是否签署，Ulusoy 均有权获得报酬。"),
-        ("7.2 The remuneration model (commission, margin or Ulusoy acting as contracting party) and rate shall be agreed for each project. Unless otherwise agreed in writing, the commission shall be not less than [●]% of the contract value.",
-         "7.2 报酬模式（佣金、差价或由 Ulusoy 作为签约方）及比例应逐个项目约定。除非另有书面约定，佣金不低于合同金额的[●]%。"),
+        (f"7.2 The remuneration model (commission, margin or Ulusoy acting as contracting party) may be agreed for each project. Unless otherwise agreed in writing, the commission is {R}% of the contract value. \"Contract value\" means the total price payable by the customer, including all variations, spare parts and services, excluding only VAT.",
+         f"7.2 报酬模式（佣金、差价或由 Ulusoy 作为签约方）可逐个项目约定。除非另有书面约定，佣金为合同金额的{R}%。“合同金额”指客户应付的全部价款，包括所有变更、备件及服务，仅不含增值税。"),
         (f"7.3 Commission is paid in USD, in proportion to each payment {S} receives from the customer, within fifteen (15) days of receipt, without set-off or deduction.",
          f"7.3 佣金以美元支付，按{SZ}每次收到客户付款的比例，在收款后十五（15）日内支付，不得抵销或扣减。"),
         (f"7.4 {S} shall inform Ulusoy of every offer, contract and payment involving a Registered Opportunity and, on request, provide copies of the relevant invoices.",
          f"7.4 {SZ}应将涉及登记项目的每份报价、合同及付款告知 Ulusoy，并应要求提供相关发票副本。"),
-        ("7.5 Tail period. Ulusoy's entitlement continues for any contract signed with a Registered Opportunity during the protection period or within twenty-four (24) months after expiry or termination of this MOU.",
-         "7.5 延续期。对于在保护期内或本备忘录期满或终止后二十四（24）个月内与登记项目签订的任何合同，Ulusoy 的报酬权利持续有效。"),
-        (f"7.6 If {S} breaches Clause 6, it shall pay Ulusoy the full remuneration that Ulusoy would have earned, plus liquidated damages equal to [●]% of the contract value, without prejudice to other remedies.",
-         f"7.6 如{SZ}违反第六条，应向 Ulusoy 支付其本应获得的全部报酬，另加相当于合同金额[●]%的违约金，且不影响其他救济。"),
+        ("7.5 Tail period. Ulusoy's entitlement continues for any contract signed with a Registered Opportunity until the later of the end of its protection period and twenty-four (24) months after expiry or termination of this MOU, for whatever reason.",
+         "7.5 延续期。对于与登记项目签订的任何合同，Ulusoy 的报酬权利持续有效，直至其保护期届满之日与本备忘录因任何原因期满或终止后二十四（24）个月两者中较晚者。"),
+        (f"7.6 If {S} breaches Clause 6, it shall pay Ulusoy the full remuneration that Ulusoy would have earned, plus liquidated damages equal to {LD}% of the contract value, which the Parties agree is a genuine pre-estimate of Ulusoy's loss, without prejudice to other remedies.",
+         f"7.6 如{SZ}违反第六条，应向 Ulusoy 支付其本应获得的全部报酬，另加相当于合同金额{LD}%的违约金，双方确认该金额为对 Ulusoy 损失的合理预估，且不影响其他救济。"),
+        (f"7.7 If a customer payment is reduced, waived or not collected because of an act or omission of {S}, or a contract is cancelled for reasons attributable to {S}, Ulusoy's remuneration is calculated on the full contract value.",
+         f"7.7 如因{SZ}的作为或不作为导致客户付款被减少、豁免或未能收取，或因可归责于{SZ}的原因导致合同被取消，Ulusoy 的报酬按全部合同金额计算。"),
+        (f"7.8 All payments to Ulusoy are made without deduction or withholding of any tax. If a deduction is required by law, {S} increases the payment so that Ulusoy receives the full amount it would have received without the deduction.",
+         f"7.8 向 Ulusoy 支付的所有款项均不得扣除或代扣任何税款。如法律要求扣除，{SZ}应增加付款金额，使 Ulusoy 实际收到的金额等于未扣除时应收的全额。"),
+        ("7.9 Ulusoy invoices its remuneration. Late payments bear interest at one percent (1%) per month.",
+         "7.9 Ulusoy 就其报酬开具发票。逾期付款按每月百分之一（1%）计收利息。"),
+        (f"7.10 Once a year, Ulusoy may have an independent auditor check {S}'s records relating to Registered Opportunities. If an underpayment of more than five percent (5%) is found, {S} pays the cost of the audit.",
+         f"7.10 Ulusoy 每年可委托独立审计师核查{SZ}与登记项目相关的记录。如发现少付超过百分之五（5%），审计费用由{SZ}承担。"),
     ]))
     clauses.append(("8. First Joint Actions", "第八条 首批合作行动", [(f"8.{i+1} " + en, f"8.{i+1} " + zh) for i, (en, zh) in enumerate(c["actions"])]))
-    clauses.append(("9. Costs", "第九条 费用", [
+    clauses.append(("9. Costs and Exhibitions", "第九条 费用及展会", [
         ("9.1 Each Party bears its own costs, except as stated in this MOU. Samples, technical documentation and the travel of its own engineers are at the cost of the Party providing them.",
-         "9.1 除本备忘录另有约定外，双方各自承担己方费用。样品、技术资料及己方工程师的差旅费用由提供方承担。")]))
+         "9.1 除本备忘录另有约定外，双方各自承担己方费用。样品、技术资料及己方工程师的差旅费用由提供方承担。"),
+        (f"9.2 Exhibitions before the definitive agreement. If the Parties jointly exhibit the Products at a trade fair in the Territory before the definitive agreement is signed (and in any case within six (6) months of signing this MOU), the cost of the booth (space rental, stand construction and booth services) is shared equally between the Parties. Personnel, travel and accommodation costs remain with each Party under Clause 9.1.",
+         f"9.2 正式协议签署前的展会。如双方在正式协议签署前（且无论如何在本备忘录签署后六（6）个月内）在合作区域内共同参加展会展示合作产品，展位费用（场地租金、展台搭建及展位服务）由双方平均分担。人员、差旅及住宿费用依第9.1条由各方自行承担。"),
+        (f"9.3 Exhibitions after the definitive agreement. The definitive agreement will provide that Ulusoy, as {S}'s agent or distributor in the Territory, exhibits the Products at least once a year at a relevant trade fair in the Territory. The sharing of the costs of these exhibitions will be agreed in the definitive agreement.",
+         f"9.3 正式协议签署后的展会。正式协议将约定，Ulusoy 作为{SZ}在合作区域内的代理商或经销商，每年至少一次在合作区域内的相关展会上展示合作产品。该等展会费用的分担方式将在正式协议中约定。")]))
     clauses.append(("10. Confidentiality", "第十条 保密", [
         ("10.1 Each Party keeps confidential all non-public information received from the other, including customer, project and pricing information, and uses it only for this MOU. Customer information provided by Ulusoy remains Ulusoy's confidential information. This obligation survives for five (5) years after expiry or termination.",
          "10.1 双方应对从对方获得的所有非公开信息（包括客户、项目及价格信息）予以保密，并仅为本备忘录之目的使用。Ulusoy 提供的客户信息始终属于 Ulusoy 的保密信息。本义务在本备忘录期满或终止后继续有效五（5）年。")]))
     clauses.append(("11. Compliance", "第十一条 合规", [
-        ("11.1 Each Party complies with all applicable laws, including anti-bribery, export control, sanctions and competition laws.", "11.1 双方应遵守所有适用法律，包括反贿赂、出口管制、制裁及竞争法律。")]))
+        ("11.1 Each Party complies with all applicable laws, including anti-bribery, export control, sanctions and competition laws.", "11.1 双方应遵守所有适用法律，包括反贿赂、出口管制、制裁及竞争法律。"),
+        ("11.2 Ulusoy's remuneration is consideration for genuine market-development, sales-support and coordination services. No part of it shall be used for any improper payment.", "11.2 Ulusoy 的报酬系其提供真实的市场开发、销售支持及协调服务的对价，其任何部分均不得用于不正当付款。")]))
     clauses.append(("12. Names, Intellectual Property and Staff", "第十二条 名称、知识产权及人员", [
         ("12.1 Neither Party uses the other's name or logo, or announces this MOU publicly, without prior written consent. Each Party keeps its intellectual property.", "12.1 未经对方事先书面同意，任何一方不得使用对方名称或标识，亦不得公开宣布本备忘录。双方各自保留其知识产权。"),
         (f"12.2 During the term and for twelve (12) months after, {S} shall not employ or engage any employee of Ulusoy involved in this cooperation without Ulusoy's written consent.",
          f"12.2 在本备忘录有效期内及其后十二（12）个月内，未经 Ulusoy 书面同意，{SZ}不得雇用或聘用参与本合作的任何 Ulusoy 员工。"),
+        (f"12.3 Liability. {S} alone is responsible for its Products, their delivery, quality and performance, and indemnifies Ulusoy against any claim relating to them. Ulusoy's total liability under this MOU is limited to the remuneration it received in the preceding twelve (12) months.",
+         f"12.3 责任。{SZ}独自对其合作产品及其交付、质量和性能负责，并就与之相关的任何索赔使 Ulusoy 免受损失。Ulusoy 在本备忘录项下的全部责任以其在此前十二（12）个月内收到的报酬为限。"),
+        (f"12.4 Assignment. Ulusoy may transfer this MOU to any company of the Ulusoy Group by notice. {S} may not transfer it without Ulusoy's written consent. A change of control of {S} does not affect Ulusoy's rights.",
+         f"12.4 转让。Ulusoy 可通过通知将本备忘录转让给 Ulusoy 集团的任何公司。未经 Ulusoy 书面同意，{SZ}不得转让本备忘录。{SZ}控制权的变更不影响 Ulusoy 的权利。"),
     ]))
     clauses.append(("13. Legal Effect", "第十三条 法律效力", [
-        ("13.1 Clauses 1 to 4 and 8 are a statement of intent. Clauses 4.2, 4.3 and the special provisions of Clause 4, and Clauses 5, 6, 7, 9, 10, 11, 12, 13, 14, 15 and 16 are legally binding.",
-         "13.1 第一条至第四条及第八条为意向性条款。第4.2条、第4.3条及第四条中的特别约定，以及第五条、第六条、第七条、第九条、第十条、第十一条、第十二条、第十三条、第十四条、第十五条及第十六条具有法律约束力。")]))
+        ("13.1 Clauses 1 to 4 and 8 are a statement of intent, except Clauses 2.3, 2.4, 4.2, 4.3 and the special provisions of Clause 4, which are legally binding. Clauses 5, 6, 7, 9, 10, 11, 12, 13, 14, 15 and 16 are legally binding.",
+         "13.1 第一条至第四条及第八条为意向性条款，但第2.3条、第2.4条、第4.2条、第4.3条及第四条中的特别约定具有法律约束力。第五条、第六条、第七条、第九条、第十条、第十一条、第十二条、第十三条、第十四条、第十五条及第十六条具有法律约束力。")]))
     clauses.append(("14. Term and Termination", "第十四条 期限及终止", [
         ("14.1 This MOU takes effect on signing and remains in force for three (3) years, renewing automatically for further one (1) year periods unless either Party gives ninety (90) days' written notice.", "14.1 本备忘录自签署之日起生效，有效期三（3）年；除非任何一方提前九十（90）日书面通知，否则自动续期，每次续期一（1）年。"),
         ("14.2 Either Party may terminate this MOU on ninety (90) days' written notice. Clauses 5, 6, 7, 10, 12 and 15 survive expiry or termination for the periods stated in them.", "14.2 任何一方可提前九十（90）日书面通知终止本备忘录。第五条、第六条、第七条、第十条、第十二条及第十五条在本备忘录期满或终止后按其规定的期限继续有效。"),
@@ -216,7 +252,7 @@ def build(key):
     ]))
     clauses.append(("16. Language, Counterparts and Notices", "第十六条 语言、文本及通知", [
         ("16.1 This MOU is made in English and Chinese. In case of inconsistency, the English version prevails.", "16.1 本备忘录以英文和中文书就。如两种文本存在不一致，以英文文本为准。"),
-        ("16.2 This MOU is signed in two (2) originals; scanned signatures are valid. Notices may be given by email to the contact persons named under Clause 8.", "16.2 本备忘录一式两（2）份；扫描签字同样有效。通知可通过电子邮件发送至依第八条指定的联系人。"),
+        ("16.2 This MOU is signed in two (2) originals; scanned signatures are valid. Notices, including registration notices, may be given by email to the contact persons named under Clause 8 and are effective on the day they are sent.", "16.2 本备忘录一式两（2）份；扫描签字同样有效。通知（包括登记通知）可通过电子邮件发送至依第八条指定的联系人，并于发送当日生效。"),
     ]))
     annex = [("ANNEX A — Registered Opportunities at signing", "附件A——签署时的登记项目")] + [(f"{i+1}. " + en, f"{i+1}. " + zh) for i, (en, zh) in enumerate(c["annex"])]
     annex_b = [("ANNEX B — Registration notice (minimum content)", "附件B——登记通知（最低内容）"),
