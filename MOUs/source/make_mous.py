@@ -2,7 +2,7 @@
 """Builds the four bilingual (EN | ZH) Ulusoy MOUs as DOCX and PDF."""
 import html, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from mou_templates import build, COMPANIES, TERRITORY_EN, TERRITORY_ZH
+from mou_templates import build, COMPANIES, TERRITORY_EN, TERRITORY_ZH, TERRITORY_CRRC_EN, TERRITORY_CRRC_ZH
 import re
 from docx.enum.text import WD_COLOR_INDEX
 from docx import Document
@@ -20,7 +20,7 @@ WITNESS = ("IN WITNESS WHEREOF, the Parties have signed this MOU by their duly a
            "兹此为证，双方已由其正式授权代表于文首所载日期签署本备忘录。")
 os.makedirs(OUT, exist_ok=True); os.makedirs(S, exist_ok=True); os.makedirs(OUT + "review/", exist_ok=True)
 REVIEW = False
-LIT = [TERRITORY_EN, TERRITORY_ZH, "within six (6) months of signing this MOU", "签署后六（6）个月内",
+LIT = [TERRITORY_EN, TERRITORY_ZH, TERRITORY_CRRC_EN, TERRITORY_CRRC_ZH, "within six (6) months of signing this MOU", "签署后六（6）个月内",
   "shall first offer that appointment to Ulusoy on the same terms", "应首先以相同条件向 Ulusoy 提供该指定",
   "confirm the registration within ten (10) working days", "应在十（10）个工作日内确认登记",
   "protected for twenty-four (24) months from acceptance", "automatically renewed for further twelve (12) month periods",

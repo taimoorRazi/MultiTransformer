@@ -6,7 +6,7 @@
 | # | Clause | Point to decide | Draft position | Suggested fallback |
 |---|---|---|---|---|
 | 1 | Parties | Which Ulusoy company signs | **Decided:** Ulusoy Robotik ve Teknolojileri A.Ş. (all four) | — |
-| 2 | 2.2 | Territory | Türkiye + Balkans + Middle East/Gulf + Central Asia/Caucasus | Türkiye + named countries only |
+| 2 | 2.2 | Territory | Türkiye + Balkans + Middle East/Gulf + Central Asia/Caucasus (CRRC: Türkiye + Bulgaria, North Macedonia, Romania + Middle East/Gulf + Central Asia/Caucasus) | Türkiye + named countries only |
 | 3 | 2.4 | Ulusoy free to work with competitors | Yes, without restriction | Not a directly competing product on the same registered project without notice |
 | 4 | 3.2 | Their response time for offers / quotes | 10 working days (TBEA; CRRC indicative offers, firm offers by tender deadline); 5 working days (AILU) | 15 / 10 working days |
 | 5 | 4.1 | Deadline to sign the definitive agreement | 6 months | 9–12 months |
