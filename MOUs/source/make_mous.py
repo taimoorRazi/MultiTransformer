@@ -53,7 +53,10 @@ LIT = [TERRITORY_EN, TERRITORY_ZH, "within six (6) months of signing this MOU", 
   "regardless of any earlier contact between AILU and those customers", "无论艾录此前是否与该等客户有过接触",
   "Such purchases carry no commission", "该等采购不产生佣金",
   "prices and terms no less favourable than those offered to its best comparable customers in the Territory", "不劣于其向合作区域内最优同类客户所提供的价格及条件",
-  "prices no less favourable than those offered to any other distributor or trading partner in the Territory", "不得劣于其向合作区域内任何其他经销商或贸易伙伴提供的价格"]
+  "prices no less favourable than those offered to any other distributor or trading partner in the Territory", "不得劣于其向合作区域内任何其他经销商或贸易伙伴提供的价格",
+  "and firm offers within the deadline of the relevant tender", "并在相关招标截止日期前提供正式报价",
+  "on every service payment for the full duration of that agreement, including any extension, even after this MOU expires or terminates", "按该协议全部期限（包括任何延期）内的每笔服务付款支付，即使本备忘录已期满或终止",
+  "converted into USD at the exchange rate on the date of the customer payment or, at Ulusoy's choice, paid in the contract currency", "按客户付款当日的汇率折算为美元支付；或经 Ulusoy 选择，以合同币种支付"]
 RX = [r"the commission is \S+% of the contract value", r"liquidated damages equal to \S+% of the contract value", r"佣金为合同金额的\S+?%", r"相当于合同金额\S+?%的违约金"]
 HL = re.compile("|".join([re.escape(x) for x in sorted(LIT, key=len, reverse=True)] + RX))
 NOTE = ("INTERNAL REVIEW COPY — yellow marks commercial or legal points that need Ulusoy management approval. Send the clean version, not this one.",
