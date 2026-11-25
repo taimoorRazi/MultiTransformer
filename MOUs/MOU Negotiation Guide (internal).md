@@ -102,3 +102,24 @@ These are opening positions at the upper end of typical industrial agency ranges
 4. **Enforcement is still practical, not just legal.** Hong Kong arbitration awards are enforceable in mainland China, but cases take time and money. Staying on all customer communications is the best protection.
 5. **Liquidated damages** may be reduced by a tribunal if seen as a penalty; the "genuine pre-estimate" wording reduces, but does not remove, that risk.
 6. **The Chinese text** is our own translation. Have a native speaker and lawyer review it; the English prevails.
+
+---
+
+## CRRC — light version (current draft, v2)
+
+CRRC agreed to sign an **MOU**, which a large state-owned group reads as non-binding. The full binding draft (v1, kept in `MOUs/archive/`) would likely stall in their legal review. v2 is a **non-binding framework with a short binding core**.
+
+| Binding (protects our leads) | Non-binding / moved to project agreements |
+|---|---|
+| Registration: 10 working days, silence = accepted, rejection only for prior active talks (5) | Roles, staged plan, definitive agreement in 6 months (3, 4.1) |
+| Pre-signing introductions registered on notice within 30 days (5.5) | Preferred partner / "discuss with Ulusoy first" before another representative in Türkiye (4.5) — replaces the right of first refusal |
+| Non-circumvention incl. affiliates and EPC purchases (5.6, 6) | Joint exhibition, booth 50/50 in year one (9.2) |
+| **Fee floor:** if CRRC contracts around us or without a project agreement, our fee is not lower than what we agreed for comparable projects (7.1) | |
+| Project agreement must be agreed **before** CRRC submits its binding offer (4.2) | |
+| 12-month tail (7.2); confidentiality 3 years (10); HK law / HKIAC (15) | |
+
+**Removed from v1:** commission rate and payment mechanics, liquidated damages, audit, tax gross-up, late interest, price parity, staff no-hire, liability cap, one-way assignment, commission on long-term service agreements, currency clause. These belong in each project agreement.
+
+**After signing:** within 30 days, send one registration email under Clause 5.5 listing every customer and project already introduced (including future projects with the existing project's customer).
+
+**If CRRC asks for more:** v1 clauses can be brought back one by one (start with the commission rate in the project agreement template).

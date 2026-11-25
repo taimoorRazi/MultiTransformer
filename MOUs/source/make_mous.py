@@ -56,7 +56,18 @@ LIT = [TERRITORY_EN, TERRITORY_ZH, "within six (6) months of signing this MOU", 
   "prices no less favourable than those offered to any other distributor or trading partner in the Territory", "不得劣于其向合作区域内任何其他经销商或贸易伙伴提供的价格",
   "and firm offers within the deadline of the relevant tender", "并在相关招标截止日期前提供正式报价",
   "on every service payment for the full duration of that agreement, including any extension, even after this MOU expires or terminates", "按该协议全部期限（包括任何延期）内的每笔服务付款支付，即使本备忘录已期满或终止",
-  "converted into USD at the exchange rate on the date of the customer payment or, at Ulusoy's choice, paid in the contract currency", "按客户付款当日的汇率折算为美元支付；或经 Ulusoy 选择，以合同币种支付"]
+  "converted into USD at the exchange rate on the date of the customer payment or, at Ulusoy's choice, paid in the contract currency", "按客户付款当日的汇率折算为美元支付；或经 Ulusoy 选择，以合同币种支付",
+  "confirm or reject the registration within ten (10) working days", "应在十（10）个工作日内确认或拒绝登记",
+  "If CRRC does not reply within that period, the registration is deemed accepted", "如中车在该期限内未答复，视为接受登记",
+  "protected for twenty-four (24) months from acceptance", "renewed for further twelve (12) month periods",
+  "The Parties will agree the project agreement before CRRC submits its binding offer to the customer", "双方将在中车向客户提交有约束力的报价之前商定该项目协议",
+  "not lower than the fee agreed between the Parties for comparable projects", "不低于双方就同类项目约定的服务费",
+  "for twelve (12) months after this MOU expires or is terminated", "本备忘录期满或终止后十二（12）个月内",
+  "continues for three (3) years after expiry or termination", "继续有效三（3）年",
+  "within the first year and to share the cost of the booth (space rental, stand construction and booth services) equally", "在第一年内共同参加合作区域内的相关展会展示合作产品，并平均分担展位费用",
+  "discuss with Ulusoy first before appointing another representative for the Products in Türkiye", "在为合作产品于土耳其指定其他代表之前首先与 Ulusoy 进行商谈",
+  "within six (6) months of signing this MOU", "签署后六（6）个月内",
+  "Only Clauses 2.3, 4.3, 4.4, 5, 6, 7, 10, 11, 12, 13, 14, 15 and 16 are legally binding", "仅第2.3条、第4.3条、第4.4条及第五条、第六条、第七条、第十条、第十一条、第十二条、第十三条、第十四条、第十五条及第十六条具有法律约束力"]
 RX = [r"the commission is \S+% of the contract value", r"liquidated damages equal to \S+% of the contract value", r"佣金为合同金额的\S+?%", r"相当于合同金额\S+?%的违约金"]
 HL = re.compile("|".join([re.escape(x) for x in sorted(LIT, key=len, reverse=True)] + RX))
 NOTE = ("INTERNAL REVIEW COPY — yellow marks commercial or legal points that need Ulusoy management approval. Send the clean version, not this one.",

@@ -37,3 +37,13 @@
 **Never concede (from the negotiation guide):** registration, non-circumvention, confidentiality of our customer information, and some tail period.
 
 **Also highlighted (lower priority):** arbitration seat and language, English text prevailing, USD payment, 30-day response windows, registration covering customer affiliates, price parity, tax gross-up, assignment to Ulusoy group companies.
+
+### CRRC — light version (v2) decisions
+| # | Clause | Point to decide | Draft position | Suggested fallback |
+|---|---|---|---|---|
+| C1 | 13 | Light MOU: only registration, non-circumvention, fee floor, confidentiality, compliance and law are binding | Yes | Full binding v1 (archive) |
+| C2 | 4.2 | Project agreement agreed before CRRC's binding offer to the customer | Yes | Before contract signature with the customer |
+| C3 | 7.1 | Fee floor if CRRC contracts around us: not lower than comparable projects | Yes | Fee agreed in good faith, else arbitration |
+| C4 | 7.2 | Tail after the MOU ends | 12 months | 6 months |
+| C5 | 10 | Confidentiality period | 3 years | 2 years |
+| C6 | 4.5 | Preferred partner, non-binding (replaces right of first refusal) | Yes | — |

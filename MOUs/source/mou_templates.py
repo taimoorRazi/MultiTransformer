@@ -14,6 +14,7 @@ COMPANIES = {
 "CRRC": dict(
     file="Ulusoy - CRRC - MOU (EN + ZH)",
     short=("CRRC", "中车"),
+    light=True,
     party=("CRRC WIND POWER [full legal name to be confirmed], a company organised under the laws of the People's Republic of China, with its registered address at [address] (\"CRRC\")",
            "中车风电[完整法定名称待确认]，一家依据中华人民共和国法律设立的公司，注册地址为[地址]（以下简称“中车”）"),
     sign=("CRRC WIND POWER [full legal name]", "中车风电[完整法定名称]"),
@@ -38,7 +39,7 @@ COMPANIES = {
              "币种。如客户合同以美元以外的币种计价，佣金按该币种计算，并按客户付款当日的汇率折算为美元支付；或经 Ulusoy 选择，以合同币种支付。")],
     definitive=("a representation agreement for the Territory", "合作区域代理协议"),
     rates=("[●]", "[●]"),
-    annex=[("No opportunities listed at signing. Customers and projects introduced before signing are registered under Clause 5.6; further opportunities are added by registration notice.", "签署时未列明项目。签署前已引荐的客户及项目依第5.6条登记；其他项目通过登记通知补充。")],
+    annex=[("No opportunities listed at signing. Customers and projects introduced before signing are registered under Clause 5.5; further opportunities are added by registration notice.", "签署时未列明项目。签署前已引荐的客户及项目依第5.5条登记；其他项目通过登记通知补充。")],
 ),
 "TBEA": dict(
     file="Ulusoy - TBEA - MOU (EN + ZH)",
@@ -130,6 +131,9 @@ COMPANIES = {
 
 def build(key):
     c = COMPANIES[key]
+    if c.get("light"):
+        from mou_light import build_light
+        return build_light(c, ULUSOY, TERRITORY_EN, TERRITORY_ZH)
     S, SZ = c["short"]
     R, LD = c["rates"]
     parties = [
