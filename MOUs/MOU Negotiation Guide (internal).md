@@ -40,13 +40,13 @@ All four MOUs share the same structure (16 clauses + Annex A registered opportun
 
 | Company | Ulusoy-favourable special clause | Annex A (registered at signing) |
 |---|---|---|
-| **CRRC** | Existing projects stay under their separate contracts (e.g. the CRRC–Ulusoy–Orient contract), with no double commission; **future projects and follow-on orders with those customers are registered** — nothing named. Commission on long-term service (O&M) agreements for their full duration; non-USD contracts (e.g. EUR in the Balkans) converted at the payment-date rate or paid in that currency (7.11) | PLAKE + Makedonski Brod; Radilovo–Katselovo; Karnobat; Middle East off-grid; the existing wind project |
+| **CRRC** | General MOU — no projects or customers named. Separate project agreements prevail for their project, with no double commission; commission on long-term service (O&M) agreements for their full duration; non-USD contracts converted at the payment-date rate or paid in that currency (7.11) | None listed. Existing customers and projects already introduced: **send a registration email within 30 days of signing under Clause 5.6** |
 | **TBEA** | Projects already presented by letter and presentation are registered from signing | Radilovo–Katselovo; PLAKE + Golem Kamen; Karnobat; Middle East off-grid |
 | **AIMS** | AIMS must **first offer Ulusoy the local implementation (EPC/installation) and first-line service role**; Ulusoy gets **at least [●]% of after-sales service revenue** from registered customers (to be decided) | None listed — Beta is protected by Clause 5.6: send a registration email within 30 days of signing |
 | **AILU** | **Right of first refusal to become AILU's distributor in Türkiye** for any product line; **free samples** and USD quotes within 5 days | None yet — register by notice as leads appear |
 
 **Check before sending:**
-- **CRRC:** the CRRC Wind legal name; Annex A uses the CRRC version of North Macedonia (PLAKE + Makedonski Brod). The TBEA MOU uses PLAKE + Golem Kamen — confirm the current configuration with the partner.
+- **CRRC:** confirm the CRRC Wind legal name and address. Within 30 days of signing, register by email under Clause 5.6 the customers and projects already introduced, including future projects with the customer of the existing project.
 - **TBEA:** which TBEA entity signs (parent TBEA Co., Ltd. or a subsidiary such as the international or Hengyang company).
 - **AIMS:** do **not** add anything about free concepts (Xindi asked for confidentiality). Confirm the signing entity name and address. **Within 30 days of signing, register Beta by email under Clause 5.6**, quoting your earlier message to Xindi as the original introduction date.
 - **AILU:** confirm the registered address (88 Yangle Road; district to confirm).
