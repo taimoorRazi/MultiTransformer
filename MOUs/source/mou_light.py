@@ -77,11 +77,8 @@ def build_light(c, ULUSOY, TERRITORY_EN, TERRITORY_ZH):
          "7.2 本备忘录期满或终止后十二（12）个月内，第五条至第七条继续适用于登记项目。"),
     ]))
     cl.append(("8. First Joint Actions", "第八条 首批合作行动", [(f"8.{i+1} " + en, f"8.{i+1} " + zh) for i, (en, zh) in enumerate(c["actions"])]))
-    cl.append(("9. Costs and Exhibitions", "第九条 费用及展会", [
-        ("9.1 Each Party bears its own costs, unless agreed otherwise in writing.", "9.1 除另有书面约定外，双方各自承担己方费用。"),
-        ("9.2 The Parties intend to exhibit the Products jointly at a relevant trade fair in the Territory within the first year and to share the cost of the booth (space rental, stand construction and booth services) equally. Personnel and travel costs remain with each Party.",
-         "9.2 双方拟在第一年内共同参加合作区域内的相关展会展示合作产品，并平均分担展位费用（场地租金、展台搭建及展位服务）。人员及差旅费用由各方自行承担。"),
-    ]))
+    cl.append(("9. Costs", "第九条 费用", [
+        ("9.1 Each Party bears its own costs, unless agreed otherwise in writing.", "9.1 除另有书面约定外，双方各自承担己方费用。")]))
     cl.append(("10. Confidentiality", "第十条 保密", [
         ("10.1 Each Party keeps confidential all non-public information received from the other, including customer, project and pricing information, and uses it only for this cooperation. Customer information provided by Ulusoy remains Ulusoy's confidential information. This obligation continues for three (3) years after expiry or termination.",
          "10.1 双方应对从对方获得的所有非公开信息（包括客户、项目及价格信息）予以保密，并仅为本合作之目的使用。Ulusoy 提供的客户信息始终属于 Ulusoy 的保密信息。本义务在本备忘录期满或终止后继续有效三（3）年。")]))
