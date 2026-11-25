@@ -9,14 +9,11 @@ ULUSOY = {
 TERRITORY_EN = ("the Republic of Türkiye as the primary market, together with the Balkans (including Bulgaria, North Macedonia, Serbia, Romania, Greece and Albania), "
                 "the Middle East and Gulf, and Central Asia and the Caucasus")
 TERRITORY_ZH = "以土耳其共和国为主要市场，并包括巴尔干地区（含保加利亚、北马其顿、塞尔维亚、罗马尼亚、希腊和阿尔巴尼亚）、中东及海湾地区，以及中亚和高加索地区"
-TERRITORY_CRRC_EN = "the Republic of Türkiye as the primary market, together with Bulgaria, North Macedonia and Romania, the Middle East and Gulf, and Central Asia and the Caucasus"
-TERRITORY_CRRC_ZH = "以土耳其共和国为主要市场，并包括保加利亚、北马其顿和罗马尼亚、中东及海湾地区，以及中亚和高加索地区"
 
 COMPANIES = {
 "CRRC": dict(
     file="Ulusoy - CRRC - MOU (EN + ZH)",
     short=("CRRC", "中车"),
-    territory=(TERRITORY_CRRC_EN, TERRITORY_CRRC_ZH),
     party=("CRRC WIND POWER [full legal name to be confirmed], a company organised under the laws of the People's Republic of China, with its registered address at [address] (\"CRRC\")",
            "中车风电[完整法定名称待确认]，一家依据中华人民共和国法律设立的公司，注册地址为[地址]（以下简称“中车”）"),
     sign=("CRRC WIND POWER [full legal name]", "中车风电[完整法定名称]"),
@@ -156,7 +153,7 @@ def build(key):
          f"1.1 本备忘录旨在记录双方在合作区域内共同开发{SZ}合作产品市场的意向，并确立保护 Ulusoy 所引荐客户及项目机会的约束性规则。")]))
     clauses.append(("2. Scope", "第二条 合作范围", [
         (f"2.1 Products. \"Products\" means {c['products'][0]}.", f"2.1 合作产品。“合作产品”指{c['products'][1]}。"),
-        (f"2.2 Territory. \"Territory\" means {c.get('territory', (TERRITORY_EN, TERRITORY_ZH))[0]}.", f"2.2 合作区域。“合作区域”指{c.get('territory', (TERRITORY_EN, TERRITORY_ZH))[1]}。"),
+        (f"2.2 Territory. \"Territory\" means {TERRITORY_EN}.", f"2.2 合作区域。“合作区域”指{TERRITORY_ZH}。"),
         (f"2.3 Affiliates. {S} shall procure that its affiliates comply with this MOU as if they were a Party. Products supplied by {S}'s affiliates are covered by this MOU.",
          f"2.3 关联公司。{SZ}应促使其关联公司如同本备忘录一方一样遵守本备忘录。由{SZ}关联公司提供的产品同样受本备忘录约束。"),
         ("2.4 Ulusoy's freedom to cooperate. Ulusoy is free to cooperate with other manufacturers and suppliers, including competitors, in the Territory and elsewhere. This does not breach this MOU, provided Ulusoy keeps the other Party's confidential information confidential.",
