@@ -10,7 +10,7 @@ from docx import Document
 from docx.shared import Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 
-TR_DIR = os.environ.get("TR_JSON", "/tmp/claude-0/-home-user-MultiTransformer/781dfe07-793a-5a60-ad45-b2b15a87b96b/scratchpad/tr/")
+TR_DIR = os.environ.get("TR_JSON", os.path.join(os.path.dirname(os.path.abspath(__file__)), "tr") + "/")
 OUT = M.OUT + "Turkish/"
 os.makedirs(OUT, exist_ok=True)
 TOP = "INTERNAL — TURKISH READING COPY  ·  DAHİLİ — TÜRKÇE OKUMA NÜSHASI"
