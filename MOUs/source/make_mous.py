@@ -67,7 +67,12 @@ LIT = [TERRITORY_EN, TERRITORY_ZH, "within six (6) months of signing this MOU", 
   "within the first year and to share the cost of the booth (space rental, stand construction and booth services) equally", "在第一年内共同参加合作区域内的相关展会展示合作产品，并平均分担展位费用",
   "discuss with Ulusoy first before appointing another representative for the Products in Türkiye", "在为合作产品于土耳其指定其他代表之前首先与 Ulusoy 进行商谈",
   "within six (6) months of signing this MOU", "签署后六（6）个月内",
-  "Only Clauses 2.3, 4.3, 4.4, 5, 6, 7, 10, 11, 12, 13, 14, 15 and 16 are legally binding", "仅第2.3条、第4.3条、第4.4条及第五条、第六条、第七条、第十条、第十一条、第十二条、第十三条、第十四条、第十五条及第十六条具有法律约束力"]
+  "Only Clauses 2.3, 4.3, 4.4, 5, 6, 7, 10, 11, 12, 13, 14, 15 and 16 are legally binding", "仅第2.3条、第4.3条、第4.4条及第五条、第六条、第七条、第十条、第十一条、第十二条、第十三条、第十四条、第十五条及第十六条具有法律约束力",
+  "TBEA shall first discuss the appointment with Ulusoy in good faith for thirty (30) days", "应首先与 Ulusoy 本着诚信原则进行为期三十（30）日的协商",
+  "the commission under Clause 7.2 applies to the price of the Products and services supplied by TBEA and its affiliates", "第7.2条项下的佣金适用于特变电工及其关联公司所供产品及服务的价款",
+  "is paid together with the last payment before that retention, and does not wait for its release", "随该扣留前的最后一笔付款一并支付，无需等待该款项释放",
+  "host customer factory visits and audits in China at its own cost", "自费接待客户赴华参观工厂及审核",
+  "Each Party bears its own taxes", "双方各自承担其税款"]
 RX = [r"the commission is \S+% of the contract value", r"liquidated damages equal to \S+% of the contract value", r"佣金为合同金额的\S+?%", r"相当于合同金额\S+?%的违约金"]
 HL = re.compile("|".join([re.escape(x) for x in sorted(LIT, key=len, reverse=True)] + RX))
 NOTE = ("INTERNAL REVIEW COPY — yellow marks commercial or legal points that need Ulusoy management approval. Send the clean version, not this one.",

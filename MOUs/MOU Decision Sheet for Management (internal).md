@@ -47,3 +47,12 @@
 | C4 | 7.2 | Tail after the MOU ends | 12 months | 6 months |
 | C5 | 10 | Confidentiality period | 3 years | 2 years |
 | C6 | 4.5 | Preferred partner, non-binding (replaces right of first refusal) | Yes | — |
+
+### TBEA — balanced version (v2) decisions
+| # | Clause | Point to decide | Draft position | Suggested fallback |
+|---|---|---|---|---|
+| T1 | 4.2 | Right of first negotiation in Türkiye (replaces right of first refusal) | 30 days' good-faith talks first | — |
+| T2 | 7.11 | EPC contracts: commission on TBEA's own scope; rest agreed per project | Yes | Reduced rate on full EPC value |
+| T3 | 7.12 | Commission on retention paid with the last payment before retention | Yes | Paid when retention is released |
+| T4 | 3.2 | TBEA hosts customer factory visits and audits in China at its cost | Yes | Shared case by case |
+| T5 | 7.6 / 7.8 / 6.4 | Removed: liquidated damages, tax gross-up, price parity | Removed to reduce friction | — |

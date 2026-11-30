@@ -41,13 +41,13 @@ All four MOUs share the same structure (16 clauses + Annex A registered opportun
 | Company | Ulusoy-favourable special clause | Annex A (registered at signing) |
 |---|---|---|
 | **CRRC** | General MOU — no projects or customers named. Separate project agreements prevail for their project, with no double commission; commission on long-term service (O&M) agreements for their full duration; non-USD contracts converted at the payment-date rate or paid in that currency (7.11) | None listed. Existing customers and projects already introduced: **send a registration email within 30 days of signing under Clause 5.6** |
-| **TBEA** | Projects already presented by letter and presentation are registered from signing | Radilovo–Katselovo; PLAKE + Golem Kamen; Karnobat; Middle East off-grid |
+| **TBEA** | Balanced binding version (v2): parent TBEA Co., Ltd. signs, subsidiaries covered (4.5); projects already presented registered by notice (4.4) — none named; right of first **negotiation** (4.2); EPC commission only on TBEA's own scope (7.11); retention does not delay commission (7.12); TBEA hosts customer factory visits at its cost; no LDs, no price parity, no tax gross-up, mutual no-solicit, mutual assignment; no exhibitions | None listed. **Within 30 days of signing, register by email under 4.4 / 5.6** the projects already presented (Radilovo–Katselovo, PLAKE, Karnobat, Middle East) |
 | **AIMS** | AIMS must **first offer Ulusoy the local implementation (EPC/installation) and first-line service role**; Ulusoy gets **at least [●]% of after-sales service revenue** from registered customers (to be decided) | None listed — Beta is protected by Clause 5.6: send a registration email within 30 days of signing |
 | **AILU** | **Right of first refusal to become AILU's distributor in Türkiye** for any product line; **free samples** and USD quotes within 5 days | None yet — register by notice as leads appear |
 
 **Check before sending:**
 - **CRRC:** confirm the CRRC Wind legal name and address. Within 30 days of signing, register by email under Clause 5.6 the customers and projects already introduced, including future projects with the customer of the existing project.
-- **TBEA:** which TBEA entity signs (parent TBEA Co., Ltd. or a subsidiary such as the international or Hengyang company).
+- **TBEA:** confirm the parent's registered address and the list of subsidiaries in 4.5. Within 30 days of signing, send the registration email for the projects already presented.
 - **AIMS:** do **not** add anything about free concepts (Xindi asked for confidentiality). Confirm the signing entity name and address. **Within 30 days of signing, register Beta by email under Clause 5.6**, quoting your earlier message to Xindi as the original introduction date.
 - **AILU:** confirm the registered address (88 Yangle Road; district to confirm).
 - **All:** fill in the date and place of signing; review the rates below.

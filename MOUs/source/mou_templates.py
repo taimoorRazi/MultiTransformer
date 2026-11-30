@@ -44,30 +44,50 @@ COMPANIES = {
 "TBEA": dict(
     file="Ulusoy - TBEA - MOU (EN + ZH)",
     short=("TBEA", "特变电工"),
-    party=("TBEA CO., LTD. [or the relevant TBEA subsidiary — to be confirmed], a company organised under the laws of the People's Republic of China, with its registered address at [address] (\"TBEA\")",
-           "特变电工股份有限公司[或相关特变电工子公司——待确认]，一家依据中华人民共和国法律设立的公司，注册地址为[地址]（以下简称“特变电工”）"),
-    sign=("TBEA CO., LTD. [or relevant subsidiary]", "特变电工股份有限公司[或相关子公司]"),
+    party=("TBEA CO., LTD. (特变电工股份有限公司), a company organised under the laws of the People's Republic of China, with its registered address at [address] (\"TBEA\")",
+           "特变电工股份有限公司（TBEA CO., LTD.），一家依据中华人民共和国法律设立的公司，注册地址为[地址]（以下简称“特变电工”）"),
+    sign=("TBEA CO., LTD.", "特变电工股份有限公司"),
     place=("[Hengyang, China]", "[中国衡阳]"),
     subtitle=("on Cooperation in Energy and Grid Market Development\nin Türkiye and the Region", "关于在土耳其及周边地区开展能源与电网市场开发合作"),
     recital=("TBEA manufactures power and distribution transformers, switchgear and gas-insulated switchgear, cables and conductors, solar inverters and battery storage systems, and delivers substation and power-plant projects including on an EPC basis.",
              "特变电工从事电力变压器及配电变压器、开关设备及气体绝缘开关设备、电线电缆、光伏逆变器及储能系统的制造，并以包括 EPC 在内的方式承接变电站及电站项目。"),
     products=("(a) power, distribution and dry-type transformers and reactors; (b) switchgear, gas-insulated switchgear and protection systems; (c) cables and conductors; (d) prefabricated and mobile substations; (e) solar inverters, battery energy storage systems and power conversion systems; (f) substation, transmission and power-plant projects including EPC; and (g) any other TBEA products later offered in the Territory",
               "（a）电力变压器、配电变压器、干式变压器及电抗器；（b）开关设备、气体绝缘开关设备及保护系统；（c）电线电缆；（d）预制舱式及移动式变电站；（e）光伏逆变器、电池储能系统及储能变流器；（f）包括 EPC 在内的变电站、输电及电站项目；以及（g）此后在合作区域内提供的任何其他特变电工产品"),
-    party_roles=("provide product and project documentation, references and engineering support; prepare technical and commercial offers for Registered Opportunities within ten (10) working days of request; support qualification with utilities and developers; host customer factory visits; and designate a contact team for the Territory",
-                 "提供产品及项目资料、业绩证明及工程支持；在收到请求后十（10）个工作日内为登记项目编制技术及商务报价；支持在电力公司及开发商处的资格认证；接待客户参观工厂；并为合作区域指定对接团队"),
+    party_roles=("provide product and project documentation, references and engineering support; prepare indicative technical and commercial offers for Registered Opportunities within ten (10) working days of request, and firm offers within the deadline of the relevant tender; support qualification with utilities and developers; host customer factory visits and audits in China at its own cost (international travel is agreed per project); and designate a contact team for the Territory",
+                 "提供产品及项目资料、业绩证明及工程支持；在收到请求后十（10）个工作日内为登记项目编制技术及商务指导性报价，并在相关招标截止日期前提供正式报价；支持在电力公司及开发商处的资格认证；自费接待客户赴华参观工厂及审核（国际差旅费用逐个项目约定）；并为合作区域指定对接团队"),
     ulusoy_roles=("identify and develop projects and customer accounts with developers, EPC contractors, utilities and industrial groups; map decision-makers and procurement timing; coordinate TBEA's teams with customers; support tenders and negotiations; and provide market, tender and competitor information",
                   "识别并开发开发商、EPC 总包商、电力公司及工业集团的项目及客户；梳理客户决策人及采购时间安排；协调特变电工团队与客户的对接；支持投标及商务谈判；并提供市场、招标及竞争对手信息"),
     actions=[("Within two (2) weeks of signing, each Party names its contact persons.", "本备忘录签署后两（2）周内，双方各自指定联系人。"),
-             ("TBEA reviews the opportunities in Annex A and indicates its supply scope and interest within thirty (30) days.", "特变电工在三十（30）日内对附件A所列项目进行评估，并说明其供货范围及意向。"),
+             ("Within thirty (30) days of signing, Ulusoy shares its priority markets and first target opportunities, and TBEA indicates its supply scope and interest.", "本备忘录签署后三十（30）日内，Ulusoy 提出其重点市场及首批目标项目，特变电工说明其供货范围及意向。"),
              ("The Parties hold a working session within sixty (60) days of signing to agree a joint plan for the Territory.", "双方在本备忘录签署后六十（60）日内召开工作会议，商定合作区域的联合计划。")],
-    special=[("Projects already presented. The projects already presented by Ulusoy to TBEA before signing, including by letter and presentation, are listed in Annex A and are Registered Opportunities from the date of signing.",
-              "已介绍项目。Ulusoy 在本备忘录签署前已通过函件及演示文件向特变电工介绍的项目列于附件A，自签署之日起即为登记项目。")],
+    special=[("Projects already presented. Projects that Ulusoy presented to TBEA before signing, including by letter or presentation, become Registered Opportunities when Ulusoy confirms them by notice under Clause 5.6, with protection counted from the date they were first presented.",
+              "已介绍项目。Ulusoy 在本备忘录签署前已通过函件或演示文件向特变电工介绍的项目，经 Ulusoy 依第5.6条发出通知确认后即成为登记项目，保护期自首次介绍之日起计算。"),
+             ("TBEA subsidiaries. This MOU covers the Products of TBEA's subsidiaries, including TBEA Hengyang Transformer Co., Ltd., TBEA Shenyang Transformer Group Co., Ltd., TBEA Xinjiang Sunoasis Co., Ltd. and TBEA's cable companies [list to be confirmed]. TBEA shall procure that they comply with this MOU.",
+              "特变电工子公司。本备忘录涵盖特变电工子公司的产品，包括特变电工衡阳变压器有限公司、特变电工沈阳变压器集团有限公司、特变电工新疆新能源股份有限公司及特变电工电缆企业[名单待确认]。特变电工应促使上述子公司遵守本备忘录。")],
+    extra7=[("EPC contracts. Where TBEA acts as EPC or turnkey contractor, the commission under Clause 7.2 applies to the price of the Products and services supplied by TBEA and its affiliates; the remuneration on the remaining scope (civil works and third-party equipment) is agreed for each project.",
+             "EPC 合同。如特变电工作为 EPC 或交钥匙总包方，第7.2条项下的佣金适用于特变电工及其关联公司所供产品及服务的价款；其余范围（土建工程及第三方设备）的报酬逐个项目约定。"),
+            ("Retention. Commission on any part of the price retained by the customer as retention or performance security is paid together with the last payment before that retention, and does not wait for its release.",
+             "质保金。客户作为质保金或履约担保而扣留的价款部分，其对应佣金随该扣留前的最后一笔付款一并支付，无需等待该款项释放。")],
+    heads={"9": ("9. Costs", "第九条 费用")},
+    over={"9.2": None, "9.3": None,
+          "4.2": ("4.2 Right of first negotiation. During the term of this MOU, before appointing any other agent, representative or distributor for the Products in Türkiye, TBEA shall first discuss the appointment with Ulusoy in good faith for thirty (30) days.",
+                  "4.2 优先协商权。在本备忘录有效期内，特变电工在为合作产品于土耳其指定任何其他代理商、代表或经销商之前，应首先与 Ulusoy 本着诚信原则进行为期三十（30）日的协商。"),
+          "6.4": ("6.4 TBEA shall not split, re-route or restructure any contract, or shift price between products and services, to reduce Ulusoy's remuneration.",
+                  "6.4 特变电工不得为减少 Ulusoy 的报酬而拆分、转移或重组任何合同，或在产品与服务之间转移价格。"),
+          "7.6": ("7.6 If TBEA breaches Clause 6, it shall pay Ulusoy the full remuneration that Ulusoy would have earned on the contracts concerned, without prejudice to other remedies.",
+                  "7.6 如特变电工违反第六条，应向 Ulusoy 支付其就相关合同本应获得的全部报酬，且不影响其他救济。"),
+          "7.8": ("7.8 Each Party bears its own taxes. If TBEA is required by law to withhold tax from a payment to Ulusoy, it shall provide the official tax receipts so that Ulusoy can claim a credit, including under the double taxation agreement between China and Türkiye.",
+                  "7.8 双方各自承担其税款。如法律要求特变电工从向 Ulusoy 支付的款项中代扣税款，特变电工应提供正式完税凭证，以便 Ulusoy 申请抵免，包括依据中国与土耳其之间的避免双重征税协定申请抵免。"),
+          "12.2": ("12.2 During the term and for twelve (12) months after, neither Party shall actively solicit for employment any employee of the other Party involved in this cooperation without the other Party's written consent.",
+                   "12.2 在本备忘录有效期内及其后十二（12）个月内，未经对方书面同意，任何一方不得主动招揽对方参与本合作的任何员工。"),
+          "12.3": ("12.3 Liability. TBEA is responsible for its Products, their delivery, quality and performance, and indemnifies Ulusoy against third-party claims relating to them. Neither Party is liable to the other for indirect or consequential loss.",
+                   "12.3 责任。特变电工对其合作产品及其交付、质量和性能负责，并就与之相关的第三方索赔使 Ulusoy 免受损失。任何一方均不对另一方的间接或后果性损失承担责任。"),
+          "12.4": ("12.4 Assignment. Either Party may transfer this MOU to a company of its group by notice. Any other transfer requires the other Party's written consent.",
+                   "12.4 转让。任何一方可通过通知将本备忘录转让给其集团内公司。其他任何转让须经对方书面同意。")},
     definitive=("a representation agreement for the Territory", "合作区域代理协议"),
     rates=("[●]", "[●]"),
-    annex=[("Radilovo and Katselovo solar and battery storage projects, Bulgaria (371 MW AC / 1,200 MWh), through Ulusoy's development partner", "保加利亚 Radilovo 及 Katselovo 光伏及储能项目（371兆瓦交流 / 1,200兆瓦时），通过 Ulusoy 的开发合作伙伴"),
-           ("PLAKE and Golem Kamen wind projects, North Macedonia, through Ulusoy's development partner", "北马其顿 PLAKE 及 Golem Kamen 风电项目，通过 Ulusoy 的开发合作伙伴"),
-           ("Karnobat solar expansion and battery storage, Bulgaria, through Ulusoy's development partner", "保加利亚 Karnobat 光伏扩建及储能项目，通过 Ulusoy 的开发合作伙伴"),
-           ("Off-grid solar and battery storage project, Middle East, through Ulusoy's development partner", "中东离网光伏及储能项目，通过 Ulusoy 的开发合作伙伴")],
+    annex=[("No opportunities listed at signing. Projects already presented and customers introduced before signing are registered under Clauses 4.4 and 5.6; further opportunities are added by registration notice.",
+            "签署时未列明项目。已介绍的项目及签署前已引荐的客户依第4.4条及第5.6条登记；其他项目通过登记通知补充。")],
 ),
 "AIMS": dict(
     file="Ulusoy - AIMS - MOU (EN + ZH)",
@@ -258,6 +278,23 @@ def build(key):
         ("16.1 This MOU is made in English and Chinese. In case of inconsistency, the English version prevails.", "16.1 本备忘录以英文和中文书就。如两种文本存在不一致，以英文文本为准。"),
         ("16.2 This MOU is signed in two (2) originals; scanned signatures are valid. Notices, including registration notices, may be given by email to the contact persons named under Clause 8 and are effective on the day they are sent.", "16.2 本备忘录一式两（2）份；扫描签字同样有效。通知（包括登记通知）可通过电子邮件发送至依第八条指定的联系人，并于发送当日生效。"),
     ]))
+    over, heads = c.get("over", {}), c.get("heads", {})
+    if over or heads:
+        cl2 = []
+        for h_en, h_zh, rows in clauses:
+            num = h_en.split(".")[0]
+            if num in heads:
+                h_en, h_zh = heads[num]
+            rr = []
+            for en, zh in rows:
+                k = en.split(" ")[0]
+                if k in over:
+                    if over[k] is None:
+                        continue
+                    en, zh = over[k]
+                rr.append((en, zh))
+            cl2.append((h_en, h_zh, rr))
+        clauses = cl2
     annex = [("ANNEX A — Registered Opportunities at signing", "附件A——签署时的登记项目")] + [(f"{i+1}. " + en, f"{i+1}. " + zh) for i, (en, zh) in enumerate(c["annex"])]
     annex_b = [("ANNEX B — Registration notice (minimum content)", "附件B——登记通知（最低内容）"),
                ("Customer name and group; plant or project and location; Products of interest; expected timing; Ulusoy contact; date of notice.",
