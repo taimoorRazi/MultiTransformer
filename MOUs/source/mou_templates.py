@@ -63,7 +63,7 @@ COMPANIES = {
     special=[("Projects already presented. The projects already presented by Ulusoy to TBEA before signing, including by letter and presentation, are listed in Annex A and are Registered Opportunities from the date of signing.",
               "已介绍项目。Ulusoy 在本备忘录签署前已通过函件及演示文件向特变电工介绍的项目列于附件A，自签署之日起即为登记项目。")],
     definitive=("a representation agreement for the Territory", "合作区域代理协议"),
-    rates=("6", "8"),
+    rates=("[●]", "[●]"),
     annex=[("Radilovo and Katselovo solar and battery storage projects, Bulgaria (371 MW AC / 1,200 MWh), through Ulusoy's development partner", "保加利亚 Radilovo 及 Katselovo 光伏及储能项目（371兆瓦交流 / 1,200兆瓦时），通过 Ulusoy 的开发合作伙伴"),
            ("PLAKE and Golem Kamen wind projects, North Macedonia, through Ulusoy's development partner", "北马其顿 PLAKE 及 Golem Kamen 风电项目，通过 Ulusoy 的开发合作伙伴"),
            ("Karnobat solar expansion and battery storage, Bulgaria, through Ulusoy's development partner", "保加利亚 Karnobat 光伏扩建及储能项目，通过 Ulusoy 的开发合作伙伴"),

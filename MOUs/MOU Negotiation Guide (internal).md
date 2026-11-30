@@ -17,11 +17,11 @@ All four MOUs share the same structure (16 clauses + Annex A registered opportun
 | **5.5 + Annex A** | Projects already presented are registered **from signing** | Protects what we have already introduced (TBEA/CRRC projects, AIMS's first lead) |
 | **6 Non-circumvention** | No direct or indirect dealing with registered customers (incl. affiliates, staff, other partners); enquiries passed to us in 5 days | The core protection |
 | **7.1 Scope of remuneration** | Commission on **every** contract, follow-on order, expansion, spare part and service — even if Ulusoy doesn't sign | Captures after-sales value (where AIMS says most value is) |
-| **7.2 Rate and base** | Default commission (TBEA 6%; CRRC, AIMS and AILU left as [●] for management decision) on the **full contract value incl. variations, spares and services, excl. only VAT** | No shrinking of the base |
+| **7.2 Rate and base** | Default commission (all four left as [●] for management decision) on the **full contract value incl. variations, spares and services, excl. only VAT** | No shrinking of the base |
 | **7.3 Payment** | USD, pro-rata within 15 days of each customer payment, **no set-off** | Cash flow tied to theirs, no deductions |
 | **7.4 Information rights** | They tell us about every offer, contract, payment; invoice copies on request | Lets us check commissions |
 | **7.5 Tail period** | Commission owed on contracts signed **up to 24 months after the MOU ends** | Blocks "terminate, then deal directly" |
-| **7.6 Breach** | Full commission **plus liquidated damages** (TBEA 8%; CRRC, AIMS and AILU [●]), stated as a genuine pre-estimate of loss | A real deterrent, drafted to be enforceable |
+| **7.6 Breach** | Full commission **plus liquidated damages** (all [●]), stated as a genuine pre-estimate of loss | A real deterrent, drafted to be enforceable |
 | **7.7 Payment shortfalls** | If they reduce or waive the customer's payment, or the contract is cancelled by their fault, commission is on the full value | They can't "discount away" our commission |
 | **7.8 Tax gross-up** | No withholding; if tax must be withheld, they increase the payment | Protects against Chinese withholding on service fees |
 | **7.9–7.10 Interest and audit** | 1% per month late interest; annual independent audit (they pay if underpayment >5%) | Enforces 7.4 information rights |
@@ -57,7 +57,7 @@ All four MOUs share the same structure (16 clauses + Annex A registered opportun
 | | Commission (7.2) | Liquidated damages (7.6) | Notes |
 |---|---|---|---|
 | CRRC (turbines, large projects) | [●] | [●] | To be decided by management; large contract values mean a low % is still meaningful |
-| TBEA (transformers, substations, EPC) | 6% | 8% | Expect pushback towards 3–5% on EPC-scale contracts |
+| TBEA (transformers, substations, EPC) | [●] | [●] | To be decided by management; expect pushback towards 3–5% on EPC-scale contracts |
 | AIMS (automation projects) | [●] | [●] | Plus [●]% of after-sales service revenue — all to be decided by management |
 | AILU (packaging, frames) | [●] | [●] | To be decided by management; likely to move to a distributor margin in Stage 2 |
 

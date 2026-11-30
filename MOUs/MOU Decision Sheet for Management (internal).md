@@ -16,10 +16,10 @@
 | 9 | 4.4 (AILU) | Right of first refusal to become AILU's distributor in Türkiye | Yes, any product line | Only for product lines with registered customers |
 | 10 | 5.2 | Their time to confirm a registration (silence = accepted) | 10 working days | 15–20 working days |
 | 11 | 5.4 | Protection period of a registration | 24 months, auto-renewing 12 months while active | 18 → 12 months, renewing while active |
-| 12 | 7.2 | Commission rate | TBEA 6%, **CRRC [●]%, AIMS [●]%, AILU [●]%** | To be set per company |
+| 12 | 7.2 | Commission rate | **all [●]%** (CRRC: fee per project agreement) | To be set per company |
 | 13 | 7.3 | Payment deadline after customer pays | 15 days | 30 days |
 | 14 | 7.5 | Tail period after the MOU ends | 24 months | 18 → 12 months |
-| 15 | 7.6 | Liquidated damages for going around Ulusoy | TBEA 8%, **CRRC [●]%, AIMS [●]%, AILU [●]%** | Drop LDs, keep full commission |
+| 15 | 7.6 | Liquidated damages for going around Ulusoy | **TBEA, AIMS, AILU [●]%** (CRRC: none) | Drop LDs, keep full commission |
 | 16 | 7.9 | Late-payment interest | 1% per month | 0.5% per month |
 | 17 | 7.10 | Audit: they pay if underpayment exceeds | 5% | 10% |
 | 18 | 9.1 / 3.2 (AILU) | Free samples from AILU | Yes | Samples at cost, refunded on first order |
