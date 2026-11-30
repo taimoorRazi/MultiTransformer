@@ -56,3 +56,14 @@
 | T3 | 7.12 | Commission on retention paid with the last payment before retention | Yes | Paid when retention is released |
 | T4 | 3.2 | TBEA hosts customer factory visits and audits in China at its cost | Yes | Shared case by case |
 | T5 | 7.6 / 7.8 / 6.4 | Removed: liquidated damages, tax gross-up, price parity | Removed to reduce friction | — |
+
+### v3 revision (TBEA, AILU; CRRC small fixes) — points to confirm
+| # | Clause | Point | Draft position | Fallback |
+|---|---|---|---|---|
+| V1 | 5.3 | Registration scope | TBEA: per project/plant; AILU: per customer for named Products | — |
+| V2 | 5.2 | Deemed acceptance | After 10 working days + reminder + 5 working days | — |
+| V3 | 5.4 | Registration lapses without activity | 12 months | 18 months |
+| V4 | 7.5 | Tail long-stop | 36 months (AILU consumables 24) | 24 months |
+| V5 | 7.6 | Damages for circumvention | Lost service fee only | — |
+| V6 | 12.3 | Liability | Each party for its own work; no indirect loss | Add mutual cap |
+| V7 | 2.2 | Territory | Named countries, sanctions excluded | — |

@@ -123,3 +123,25 @@ CRRC agreed to sign an **MOU**, which a large state-owned group reads as non-bin
 **After signing:** within 30 days, send one registration email under Clause 5.5 listing every customer and project already introduced (including future projects with the existing project's customer).
 
 **If CRRC asks for more:** v1 clauses can be brought back one by one (start with the commission rate in the project agreement template).
+
+---
+
+## Revision after independent review (v3 — CRRC, TBEA, AILU; AIMS unchanged)
+
+An independent legal review and a Chinese-language review were run on all four drafts. Verdict: none absurd; CRRC professional; TBEA aggressive but normal; AIMS and AILU overreaching. AIMS was left as sent (smaller counterparty, overreach acceptable). Changes made:
+
+**TBEA and AILU (new balanced template):**
+- Registration scope narrowed — TBEA: named customer for the project or plant in the notice; AILU: named customer for the Products in the notice (all plants). Further projects/products by further notice.
+- Non-circumvention: "solicit, quote, negotiate or contract" (not "contact"); public tenders and unsolicited enquiries allowed if Ulusoy is notified and involved — service fee still payable.
+- Deemed acceptance only after a reminder (10 + 5 working days); rejection also allowed where a representative was appointed before the MOU. Registration lapses after 12 months without documented Ulusoy activity.
+- "Commission" renamed **service fee** (服务费) everywhere; contract value excludes VAT, duties, freight, insurance and pass-through items.
+- Tail capped: max 36 months after the MOU ends (AILU repeat consumables: 24 months).
+- Liquidated damages = the lost service fee only (no extra penalty). Tax: each side bears its own; withholding receipts for treaty credit.
+- Mutual non-solicit, mutual intra-group assignment, each side liable for its own work (AILU: Ulusoy's import/storage/delivery included); no indirect loss.
+- Ulusoy commitments added (diligence, no statements beyond their materials, disclose competing offers on the same opportunity, quarterly reporting).
+- Clause 13 now explicit (only 1, 3.1, 3.2, 4.1, 8, 9.3 non-binding); survival periods stated; termination for cause; entire agreement; Subsidiary and Ulusoy Group defined; Territory listed by country with sanctions exclusion; HKIAC model wording; notices effective next working day.
+- Subtitle states "This MOU contains legally binding provisions — see Clause 13."
+- TBEA: retention fee paid on release (or on the due date if withheld by TBEA's default); EPC fee on TBEA's own scope.
+- AILU: single right of first refusal (duplicate removed); AILU-referred accounts exclude AILU's existing supply relationships; distributor pricing only "where AILU agrees to sell"; exhibitions kept (booth 50/50 within 6 months; yearly exhibition = intent).
+
+**CRRC (small fixes, light version kept):** short name "CRRC Wind / 中车风电"; Subsidiary defined (excludes CRRC Corporation and other SOEs); fee paid to the Ulusoy account named in the project agreement; fee floor = most recent comparable project or a reasonable market fee; reminder before deemed acceptance; Clauses 2 and 9 binding; survival incl. 11, 12, 16; Annex A referenced; sanctions exclusion; HKIAC wording; notices next working day.
