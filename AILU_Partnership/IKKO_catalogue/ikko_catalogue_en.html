@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>IKKO Luxuries Catalogue</title>
+<style>
+@page{size:140mm 225mm;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Inter","Liberation Sans",sans-serif;font-weight:300;color:#3b3b3b;background:#e9e9e9}
+.page{width:140mm;height:225mm;position:relative;overflow:hidden;page-break-after:always;background:#F8F6F0;margin:0 auto}
+img{display:block}
+/* colours */
+:root{--teal:#7BBFBA;--teal2:#69AEAB;--tealtxt:#5E9FA0;--pink:#F3C9D2;--navy:#1E2340;--cream:#F8F6F0}
+/* ---------- space background ---------- */
+.space{background:
+ radial-gradient(ellipse 60% 40% at 25% 70%,rgba(96,170,160,.45),transparent 70%),
+ radial-gradient(ellipse 50% 35% at 70% 30%,rgba(120,110,200,.35),transparent 70%),
+ radial-gradient(ellipse 45% 30% at 80% 85%,rgba(80,150,140,.35),transparent 70%),
+ radial-gradient(ellipse 70% 60% at 50% 50%,#2a2f55,#14172b 80%);}
+.stars{position:absolute;inset:0;width:100%;height:100%}
+/* ---------- cover ---------- */
+.cover .tag{position:absolute;top:24mm;width:100%;text-align:center;color:#EDEAE0;font-size:9pt;letter-spacing:.6pt;font-weight:400}
+.cover .logo{position:absolute;top:92mm;left:50%;transform:translateX(-50%);width:62mm}
+.cover .co{position:absolute;bottom:20mm;width:100%;text-align:center;color:#F1EEE6;font-weight:600;font-size:8.6pt;letter-spacing:1.2pt}
+/* ---------- about ---------- */
+.about .photo{position:absolute;top:0;left:0;width:100%;height:92mm;object-fit:cover}
+.about .panel{position:absolute;left:8mm;right:8mm;top:70mm;bottom:9mm;background:var(--teal2);clip-path:polygon(0 18mm,100% 0,100% 100%,0 100%)}
+.about .inner{position:absolute;left:15mm;right:27mm;top:94mm;color:#F4F4F0}
+.about h2{font-weight:300;font-size:15pt;margin:0 0 4mm;color:#fff}
+.about p{font-size:8pt;line-height:1.55;margin:0 0 3mm;text-align:justify}
+.about .vert{position:absolute;right:13mm;top:95mm;writing-mode:vertical-rl;color:#fff;font-size:10.5pt;letter-spacing:1.2pt;border-left:1px solid rgba(255,255,255,.7);padding-left:2mm;height:84mm}
+.facts{position:absolute;left:14mm;right:13mm;bottom:15mm;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:3mm;color:#fff}
+.fact{display:flex;gap:2mm;align-items:flex-start}
+.ic{width:9mm;height:9mm;border:1px solid #fff;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:8pt}
+.fact b{display:block;font-weight:500;font-size:8pt}
+.fact span{font-size:7pt;line-height:1.35;display:block}
+/* ---------- group ---------- */
+.group .photo{position:absolute;top:0;left:0;width:100%;height:104mm;object-fit:cover}
+.group .ailu{position:absolute;top:110mm;left:50%;transform:translateX(-50%);text-align:center;color:#C29A86;font-weight:500;font-size:8.5pt;letter-spacing:.8pt}
+.group .ailu img{width:9mm;margin:0 auto 1mm;mix-blend-mode:multiply}
+.group .lead{position:absolute;top:126mm;left:12mm;right:12mm;text-align:center;font-size:8.2pt;line-height:1.5;color:#444}
+.group .lead em{font-style:normal;color:var(--tealtxt);font-weight:600}
+.group .bar{position:absolute;top:142mm;left:11mm;right:11mm;height:2.2mm;background:#E7B9C3}
+.boxes{position:absolute;top:149mm;left:10mm;right:10mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.box{border:1px solid #9a9a9a;border-radius:0 0 18mm 18mm;height:68mm;background:#fff;text-align:center;padding:0 2.5mm}
+.box .lg{height:15mm;display:flex;align-items:center;justify-content:center;border-bottom:2px solid #E7B9C3;margin:0 -2.5mm 3mm}
+.box .lg img{max-height:11mm;max-width:28mm;mix-blend-mode:multiply}
+.box p{font-size:6.5pt;line-height:1.55;margin:0;color:#444}
+.box p em{font-style:normal;color:var(--tealtxt);font-weight:600}
+/* ---------- product pages ---------- */
+.sec-title{display:flex;align-items:baseline;gap:3mm;color:#fff}
+.sec-title .n{font-size:22pt;font-weight:600}
+.sec-title .t{font-size:11pt;font-weight:400}
+.sec-title .t small{display:block;font-size:7pt;font-weight:300}
+.prod{display:grid;grid-template-columns:30mm 1fr;gap:4mm;align-items:start}
+.prod img{width:30mm;height:25mm;object-fit:cover}
+.spec h4{margin:0;font-size:8.6pt;font-weight:600;color:#333}
+.spec h4 small{display:block;font-size:6.4pt;font-weight:300;color:#666;margin-top:.3mm}
+.spec table{border-collapse:collapse;font-size:6.5pt;margin-top:1mm;line-height:1.35}
+.spec td{padding:0 1.5mm 0 0;vertical-align:top}.spec td:first-child{font-weight:500;white-space:nowrap}
+.dia{display:flex;gap:1.6mm;align-items:flex-end;margin-top:1.5mm}
+.dia div{text-align:center;font-size:5pt;color:#333}
+.dia i{display:block;border:1px solid #444;border-radius:.6mm .6mm 0 0;margin:0 auto .6mm;position:relative}
+.dia i:after{content:"";position:absolute;left:50%;top:-1.3mm;transform:translateX(-50%);width:45%;height:1.2mm;border:1px solid #444;border-bottom:0}
+.p4 .head{position:absolute;top:0;left:0;right:0;height:62mm;background:var(--teal)}
+.p4 .head .sec-title{position:absolute;top:6mm;left:9mm}
+.p4 .ext{position:absolute;top:22mm;left:9mm;right:8mm;color:#fff}
+.p4 .ext .spec h4,.p4 .ext .spec h4 small,.p4 .ext .dia div{color:#fff}.p4 .ext .dia i,.p4 .ext .dia i:after{border-color:#fff}
+.p4 .guard{position:absolute;top:63mm;left:6mm;right:6mm;height:46mm;object-fit:cover}
+.p4 .lam{position:absolute;top:115mm;left:8mm;right:8mm}
+.p4 .spbg{position:absolute;top:152mm;left:5mm;right:5mm;bottom:5mm;background:#BFDCDA}
+.p4 .sp{position:absolute;top:156mm;left:9mm;right:8mm}
+.p4 .d3{position:absolute;top:189mm;left:8mm;right:8mm;background:#fff;padding:2.5mm;bottom:7mm}
+.p5 .eco{position:absolute;top:8mm;left:8mm;right:7mm}
+.p5 .softbg{position:absolute;top:45mm;left:0;right:0;height:38mm;background:#BFDCDA}
+.p5 .soft{position:absolute;top:48mm;left:8mm;right:7mm}
+.p5 .col{position:absolute;top:86mm;left:6mm;right:6mm;background:#fff;padding:2mm;border:4mm solid #BFDCDA;border-top-width:2mm}
+.p5 .inj{position:absolute;top:131mm;left:9mm;right:9mm;border-bottom:1px solid #9bc8c6;padding-bottom:1.5mm}
+.p5 .inj .n{font-size:22pt;font-weight:600;color:var(--tealtxt)}
+.p5 .inj .t{font-size:11pt;color:#333}.p5 .inj .t small{font-size:7pt;color:#666;display:block}
+.amp{position:absolute;top:146mm;left:7mm;width:62mm;border:1px solid #6aa8a6;display:grid;grid-template-columns:20mm 1fr}
+.amp img{width:20mm;height:27mm;object-fit:cover;background:#BFDCDA}
+.amp div{padding:1.5mm 2mm;font-size:6pt;line-height:1.35}
+.amp h5{margin:0 0 1mm;font-size:8.6pt;font-weight:600;color:#333;border-bottom:1px solid #6aa8a6;padding-bottom:.8mm}
+.feat{position:absolute;left:7mm;width:60mm;font-size:6.2pt;line-height:1.4;border-bottom:1px solid #cfcfcf;padding:1.4mm 0 1.4mm 7mm}
+.feat b{font-size:7.6pt;font-weight:600;color:#333}.feat b small{font-weight:300;font-size:6pt;color:#666;margin-left:1mm}
+.feat:before{content:attr(data-i);position:absolute;left:0;top:1.6mm;width:4.4mm;height:4.4mm;border:1px solid #6aa8a6;border-radius:50%;font-size:6pt;text-align:center;line-height:4.4mm;color:#6aa8a6}
+.cheese{position:absolute;top:146mm;left:72mm;right:6mm;bottom:8mm;background:#BFDCDA}
+.cheese .txt{padding:3mm 3.5mm;font-size:6.4pt;line-height:1.45;color:#333}
+.cheese h5{margin:0;font-size:8.6pt;font-weight:600}
+.cheese .big{font-size:7.6pt;font-weight:600;margin-top:1.5mm}
+.cheese img{position:absolute;bottom:0;left:0;width:100%;height:30mm;object-fit:cover}
+/* ---------- R&D ---------- */
+.rnd .photo{position:absolute;top:0;left:0;width:100%;height:82mm;object-fit:cover}
+.rnd .blk{position:absolute;left:10mm;right:10mm}
+.rnd h3{margin:0;font-weight:300;font-size:14pt;color:var(--tealtxt);border-bottom:1px solid #9bc8c6;display:inline-block;padding-bottom:.8mm}
+.rnd p{font-size:7.6pt;line-height:1.5;margin:1.5mm 0}
+.pat{display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;margin-top:2mm}
+.pat .c{width:10mm;height:10mm;border:1px solid #333;border-radius:50%;margin:0 auto 1mm;font-size:13pt;font-style:italic;line-height:10mm}
+.pat b{display:block;font-size:7.6pt;font-weight:600;color:var(--tealtxt)}
+.pat span{font-size:6.2pt}
+.certs{position:absolute;bottom:8mm;left:10mm;right:10mm;display:grid;grid-template-columns:3fr 0.9fr;gap:2mm;align-items:end}
+.certs img{width:100%;max-height:40mm;object-fit:contain}
+.certlab{display:grid;grid-template-columns:1fr 1fr 1fr;font-size:6pt;text-align:center;margin-top:1mm}
+.permits{font-size:5.6pt;text-align:center;line-height:1.3}
+/* ---------- facilities ---------- */
+.fac .title{position:absolute;top:12mm;right:12mm;color:var(--tealtxt)}
+.fac .title b{font-weight:300;font-size:15pt;display:block}.fac .title:before{content:"";position:absolute;left:-4mm;top:2.5mm;width:2.2mm;height:2.2mm;background:var(--tealtxt)}
+.mach{position:absolute;font-size:6.8pt;line-height:1.45}
+.mach img{mix-blend-mode:multiply}
+.mach h4{margin:1.5mm 0 0;font-size:8.6pt;font-weight:600;letter-spacing:.3pt;color:#333}
+.mach h4 small{display:block;font-weight:300;color:var(--tealtxt);font-size:7.4pt;letter-spacing:0}
+.mach .bl{border-left:1px solid #9bc8c6;padding-left:2.5mm}
+.mach p{margin:1.4mm 0}
+/* ---------- back ---------- */
+.back .panel{position:absolute;top:8mm;left:9mm;right:9mm;height:128mm;background:#79C6B9;clip-path:polygon(0 0,100% 0,100% 100%,0 70%)}
+.back .txt{position:absolute;top:22mm;left:17mm;right:16mm;color:#FFF8E8}
+.back h2{margin:0;font-weight:300;font-size:16pt}
+.back .rule{width:50mm;border-top:1px solid #FFF8E8;margin:3mm 0 5mm}
+.back p{font-size:8pt;line-height:1.5;margin:0 0 3.5mm}
+.back .contact{position:absolute;bottom:22mm;left:15mm;color:#F1EEE6;font-size:7.6pt;line-height:1.55}
+.back .contact h3{margin:0 0 1mm;font-size:11pt;font-weight:600;letter-spacing:.6pt;border-bottom:1px solid #F1EEE6;display:inline-block;padding-right:8mm}
+.back .web{position:absolute;bottom:10mm;left:15mm;color:#F1EEE6;font-weight:600;font-size:9pt;letter-spacing:.8pt}
+.back .lg{position:absolute;bottom:8mm;right:12mm;width:28mm}
+.pn{position:absolute;bottom:3mm;width:100%;text-align:center;font-size:5.5pt;color:#aaa}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="page cover space"><canvas class="stars" id="s1"></canvas>
+  <div class="tag">Better Innovative Technology, Better Cosmetic Package</div>
+  <img class="logo" src="img/cover_logo.png">
+  <div class="co">SHANGHAI IKKO NEW MATERIAL TECHNOLOGY CO., LTD</div>
+</section>
+
+<!-- 2 ABOUT -->
+<section class="page about">
+  <img class="photo" src="img/about_photo.jpg">
+  <div class="panel"></div>
+  <div class="inner">
+    <h2>About IKKO</h2>
+    <p>Shanghai IKKO New Material Technology Co., Ltd was founded in 2017. It is a professional company specialising in the R&amp;D, design, manufacture and sale of soft tubes and containers for high-end cosmetics, pharmaceutical, food and daily-chemical products, as well as AB tubes for building materials. We have invested heavily in building an R&amp;D team and deploying high-calibre talent, providing customers with considerate technical advice and tailor-made, best-suited quality products. Our equipment, imported from Switzerland, Denmark, Germany and other countries, meets the different requirements of pharmaceutical-grade and food-grade customers.</p>
+    <p>Integrated solutions that easily turn your ideas into reality.</p>
+  </div>
+  <div class="vert">The Aesthetic Design Is Near Perfect</div>
+  <div class="facts">
+    <div class="fact"><div class="ic">✎</div><div><b>Registration Date</b><span>Established April 2017</span></div></div>
+    <div class="fact"><div class="ic">◈</div><div><b>Total Investment</b><span>RMB 96.8 million</span></div></div>
+    <div class="fact"><div class="ic">▥</div><div><b>Shareholder</b><span>The parent company is Ailu Group, a company listed on the NEEQ (stock code: 830970)</span></div></div>
+  </div>
+</section>
+
+<!-- 3 AILU GROUP -->
+<section class="page group">
+  <img class="photo" src="img/group_photo.jpg">
+  <div class="ailu"><img src="img/ailu_logo.jpg">AILU GROUP</div>
+  <div class="lead">Over <em>RMB 1.4 billion</em> invested, <em>15</em> years of history, <em>70+</em> patents including <em>20+</em> invention patents, and <em>500+</em> well-known customers. One of the largest powder-packaging companies in Asia.</div>
+  <div class="bar"></div>
+  <div class="boxes">
+    <div class="box"><div class="lg"><img src="img/logo_ikko_box.jpg"></div>
+      <p>Founded in <em>2017</em><br><em>20+</em> patents<br><em>9</em> invention patents<br>Heavily funded R&amp;D team providing considerate technical advice and tailor-made, best-suited quality products</p></div>
+    <div class="box"><div class="lg"><img src="img/logo_revopac.jpg"></div>
+      <p>Registered capital <em>RMB 20 million</em><br><em>15</em> patents<br><em>2</em> invention patents<br>Nearly <em>100</em> well-known customers<br>One of the most complete companies worldwide in automatic robotic lines for powder filling and packing</p></div>
+    <div class="box"><div class="lg"><img src="img/logo_fbraind.jpg"></div>
+      <p>Fbraind Brand Management puts the company's products at the core, coordinates brand resources from a macro perspective and reads changes and trends in market demand, helping companies judge accurately and create demand, so products sell well, sell fast and keep selling.</p></div>
+  </div>
+</section>
+
+<!-- 4 TUBE SERIES -->
+<section class="page p4">
+  <div class="head"><div class="sec-title"><span class="n">01</span><span class="t">Tube Series Products</span></div></div>
+  <div class="ext prod"><img src="img/tube_extrusion_small.jpg"><div class="spec"><h4>Extrusion Tube</h4>
+    <table><tr><td>Process:</td><td>Tube extrusion – heading – printing – hot stamping – punching, foil sealing &amp; capping / punching &amp; end sealing</td></tr>
+    <tr><td>Thickness:</td><td>Ø19/22/25: 0.37 mm; Ø30/35/38/40: 0.47 mm; Ø45/50: 0.51 mm</td></tr>
+    <tr><td>Diameter:</td><td>16 / 19 / 22 / 25 / 30 / 35 / 38 / 40 / 45 / 50</td></tr>
+    <tr><td>Printing:</td><td>Offset / silk screen / hot stamping</td></tr></table><div class="dia" data-d="std"></div></div></div>
+  <img class="guard" src="img/tube_guardian.jpg">
+  <div class="lam prod"><img src="img/tube_lamination.jpg"><div class="spec"><h4>Lamination Tube</h4>
+    <table><tr><td>Process:</td><td>Flexo printing – tube making – silk screen – hot stamping – punching, foil sealing &amp; capping / punching &amp; end sealing</td></tr>
+    <tr><td>Thickness:</td><td>275 / 310 / 350 / 360 / 390 / 400 μm</td></tr>
+    <tr><td>Diameter:</td><td>16 / 19 / 22 / 25 / 30 / 35 / 38 / 40 / 45 / 50</td></tr>
+    <tr><td>Printing:</td><td>Flexo / silk screen / hot stamping</td></tr></table><div class="dia" data-d="lam"></div></div></div>
+  <div class="spbg"></div>
+  <div class="sp"><div class="spec"><h4 style="font-size:10pt">Special Tube</h4></div>
+    <div class="prod" style="margin-top:1.5mm"><img src="img/tube_oval.jpg"><div class="spec"><h4>• Oval Tube</h4>
+    <table><tr><td>Process:</td><td>Tube extrusion – printing – hot stamping – heading – punching, foil sealing &amp; capping / punching &amp; end sealing</td></tr>
+    <tr><td>Thickness:</td><td>Ø30/35/40: 0.47 mm</td></tr><tr><td>Diameter:</td><td>30 / 35 / 40</td></tr>
+    <tr><td>Printing:</td><td>Offset / silk screen / hot stamping</td></tr></table><div class="dia" data-d="oval"></div></div></div></div>
+  <div class="d3 prod"><img src="img/tube_3d.jpg"><div class="spec"><h4>• 3D Tube</h4>
+    <table><tr><td>Process:</td><td>Flexo + 3D printing – tube making – silk screen – hot stamping – punching, foil sealing &amp; capping / punching &amp; end sealing</td></tr>
+    <tr><td>Thickness:</td><td>310 / 350 / 400 μm</td></tr><tr><td>Diameter:</td><td>16 / 19 / 22 / 25 / 30 / 35 / 38 / 40 / 45 / 50</td></tr>
+    <tr><td>Printing:</td><td>Flexo / silk screen / hot stamping</td></tr></table><div class="dia" data-d="d3"></div></div></div>
+</section>
+
+<!-- 5 ECO / INJECTION -->
+<section class="page p5">
+  <div class="eco prod"><img src="img/tube_eco.jpg"><div class="spec"><h4>• Environment Friendly Tube (PCR / Sugarcane)</h4>
+    <table><tr><td>Process:</td><td>Tube extrusion – heading – printing – hot stamping – punching, foil sealing &amp; capping / punching &amp; end sealing</td></tr>
+    <tr><td>Thickness:</td><td>Ø19/22/25: 0.37 mm; Ø30/35/38/40: 0.47 mm; Ø45/50: 0.51 mm</td></tr>
+    <tr><td>Diameter:</td><td>16 / 19 / 22 / 25 / 30 / 35 / 38 / 40 / 45 / 50</td></tr><tr><td>Printing:</td><td>Offset / silk screen / hot stamping</td></tr></table><div class="dia" data-d="eco"></div></div></div>
+  <div class="softbg"></div>
+  <div class="soft prod"><img src="img/tube_soft.jpg"><div class="spec"><h4>• Soft Touch Tube</h4>
+    <table><tr><td>Process:</td><td>Tube extrusion – heading – printing – hot stamping – punching, foil sealing &amp; capping / punching &amp; end sealing</td></tr>
+    <tr><td>Thickness:</td><td>Ø19/22/25: 0.37 mm; Ø30/35/38/40: 0.47 mm; Ø45/50: 0.51 mm</td></tr>
+    <tr><td>Diameter:</td><td>16 / 19 / 22 / 25 / 30 / 35 / 38 / 40 / 45 / 50</td></tr><tr><td>Printing:</td><td>Offset / silk screen / hot stamping</td></tr></table><div class="dia" data-d="eco"></div></div></div>
+  <div class="col prod"><img src="img/tube_colored.jpg"><div class="spec"><h4>• Colored Tube With Hot Stamping</h4>
+    <table><tr><td>Process:</td><td>Tube extrusion – heading – printing – hot stamping – punching, foil sealing &amp; capping / punching &amp; end sealing</td></tr>
+    <tr><td>Thickness:</td><td>Ø19/22/25: 0.37 mm; Ø30/35/38/40: 0.47 mm; Ø45/50: 0.51 mm</td></tr>
+    <tr><td>Diameter:</td><td>16 / 19 / 22 / 25 / 30 / 35 / 38 / 40 / 45 / 50</td></tr><tr><td>Printing:</td><td>Offset / silk screen / hot stamping</td></tr></table><div class="dia" data-d="std"></div></div></div>
+  <div class="inj"><span class="n">02</span> <span class="t" style="display:inline-block;margin-left:2mm">Injection Series Products<small>Injection Product</small></span></div>
+  <div class="amp"><img src="img/ampoules.jpg"><div><h5>Bi-Component Ampoules</h5>Stores powder and liquid separately at the same time<br>Annual ampoule output: 19.2 million<br>Japanese Nissei precision injection machines</div></div>
+  <div class="feat" data-i="☆" style="top:177mm"><b>Patented Design<small>Design Of Patents</small></b><br>Patent applied for the bi-component ampoule design</div>
+  <div class="feat" data-i="⇌" style="top:188mm"><b>Powder + Liquid<small>Powder+Liquid</small></b><br>Powder and liquid stored separately; squeeze to mix the two, snap open and use</div>
+  <div class="feat" data-i="+" style="top:200mm;border-bottom:0"><b>Whitening Ampoules, Freeze-Dried Powder</b><br>Can replace existing packaging for VC whitening-powder ampoules and freeze-dried powders on the market</div>
+  <div class="cheese"><div class="txt"><h5>Cheese Stick</h5><div class="big">Various Cheese Sticks</div><div class="big" style="margin-top:.5mm">Equipment: 400T injection machine</div>
+    <div class="big" style="margin-top:2mm">Class 100,000 GMP</div>Produced in a GMP workshop meeting Class 100,000 cleanroom requirements</div>
+    <img src="img/cheese.jpg"></div>
+</section>
+
+<!-- 6 R&D AND QUALITY -->
+<section class="page rnd">
+  <img class="photo" src="img/rnd_photo.jpg">
+  <div class="blk" style="top:87mm"><h3>Research And Development</h3>
+    <p><b style="font-weight:500">R&amp;D is fundamental, innovation is soul.</b><br>Strong creativity and R&amp;D capability give IKKO a unique quality that is reliable and valuable.</p>
+    <div class="pat"><div><div class="c">9</div><b>Invention Patents</b><span>9 Invention Patents</span></div>
+      <div><div class="c">11</div><b>Utility Model Patents</b><span>11 Patents For Utility Models</span></div>
+      <div><div class="c">10</div><b>Design Patents</b><span>10 Design Patents</span></div></div></div>
+  <div class="blk" style="top:136mm"><h3>Excellent Quality</h3>
+    <p>Extra-perfection testing system: every step goes through strict testing and monitoring to ensure the excellent quality of our products. IKKO has complete equipment and professional testing engineers who test products in strict accordance with requirements, providing a solid guarantee for product quality.</p></div>
+  <div class="certs"><div><img src="img/certs_iso.jpg"><div class="certlab"><span>ISO 9001</span><span>ISO 14001</span><span>ISO 45001</span></div></div>
+    <div><img src="img/certs_permits.jpg"><div class="permits">QS Production License · Printing Business License · Industrial Product Production License</div></div></div>
+</section>
+
+<!-- 7 FACILITIES -->
+<section class="page fac">
+  <div class="title"><b>Facilities</b></div>
+  <div class="mach" style="top:8mm;left:10mm;width:58mm"><img src="img/m_breyer.jpg" style="width:40mm;margin-left:6mm"><div class="bl"><h4>BREYER Extrusion Line<small>Breyer Extrusion</small></h4><p>Sheet extrusion in different colours, materials and thicknesses.</p></div></div>
+  <div class="mach" style="top:30mm;left:76mm;width:54mm"><img src="img/m_nilpeter.jpg" style="width:44mm"><h4>Nilpeter Press<small>Nilpeter Press</small></h4><p>12-colour printing</p><p>Double hot stamping and silk screen printing in a single pass.</p></div>
+  <div class="mach" style="top:72mm;left:10mm;width:60mm"><img src="img/m_wh.jpg" style="width:34mm"><div class="bl"><h4>WH Flexo Printing Machine<small>WH Flexo Printing Machine From Germany</small></h4><p>Stable printing units and advanced drive technology guarantee optimum printing quality and output. Multiple models and option packages can be customised to different needs.</p></div></div>
+  <div class="mach" style="top:98mm;left:76mm;width:54mm"><img src="img/m_aisa.jpg" style="width:38mm"><h4>AISA Tube-Making Lines ×2<small>Aisa Tube-making Lines</small></h4><p>We have two processes:</p><p>Overlap<br>Decoseam (seamless)</p></div>
+  <div class="mach" style="top:140mm;left:10mm;width:60mm"><img src="img/m_injection.jpg" style="width:58mm"><div class="bl"><h4 style="display:flex;gap:4mm"><span>Yizumi Injection Machine</span><span>Nissei Injection Machine</span></h4><p>The frame is made of high-rigidity material and processes, ensuring the machine is solid and reliable. A more stable new plasticising device, a large vertical screen and a new controller with high value-added programs improve operability and functionality, expanding the injection range and achieving higher-quality moulding.</p></div></div>
+  <div class="mach" style="top:150mm;left:76mm;width:54mm"><img src="img/m_extrusion.jpg" style="width:36mm"><h4>Full-Automatic Extrusion Lines ×2<small>2 Full-automatic Extrusion Lines</small></h4><p>China's first full-automatic tube production line, able to produce 5-layer co-extruded tubes. Fully integrated process: tube making, shoulder injection, offset printing, silk screen, hot stamping, sealing and capping.</p></div>
+</section>
+
+<!-- 8 BACK COVER -->
+<section class="page back space"><canvas class="stars" id="s8"></canvas>
+  <div class="panel"></div>
+  <div class="txt"><h2>Redefine Packaging With Design</h2><div class="rule"></div>
+    <p>Every exquisite carving, every embellished detail, every new product launch embodies taste and style in the finest nuances.</p>
+    <p>Each one is an effort. Every generation is an age.</p>
+    <p>IKKO team commits to innovation, efficiency and customer service every day.</p>
+    <p>IKKO – To be for others, develop and improve, win by mutual benefit. Create extraordinary.</p></div>
+  <div class="contact"><h3>CONTACT US</h3><br>No. 88 Yangda Road, Shanyang Town,<br>Jinshan District, Shanghai<br>Tel: 021-6729 1086</div>
+  <div class="web">WWW.IKKO.NET.CN</div>
+  <img class="lg" src="img/cover_logo.png">
+</section>
+
+<script>
+// diameter icon rows
+const sets={std:[50,45,40,38,35,30,25,22,19,16],lam:[50,45,40,38,35,30,25,22,19,16],eco:[50,45,40,38,35,30,25,22,19,16],d3:[50,45,40,38,35,30,25,22,19,16],oval:[40,35,30]};
+document.querySelectorAll('.dia').forEach(d=>{(sets[d.dataset.d]||sets.std).forEach(v=>{const w=1.2+v*0.055,h=5.2+v*0.02;d.insertAdjacentHTML('beforeend',`<div><i style="width:${w}mm;height:${h}mm"></i>Ø${v}</div>`)})});
+// star field
+function stars(id,seed){const c=document.getElementById(id);const r=c.getBoundingClientRect();c.width=r.width*2;c.height=r.height*2;const x=c.getContext('2d');let s=seed;const rnd=()=>{s=(s*9301+49297)%233280;return s/233280};
+for(let i=0;i<900;i++){const a=rnd()*0.9+0.1,rad=rnd()<0.93?rnd()*1.3+0.3:rnd()*3+1.5;x.fillStyle=`rgba(255,255,255,${a})`;x.beginPath();x.arc(rnd()*c.width,rnd()*c.height,rad,0,6.283);x.fill()}}
+stars('s1',7);stars('s8',13);
+</script>
+</body></html>
